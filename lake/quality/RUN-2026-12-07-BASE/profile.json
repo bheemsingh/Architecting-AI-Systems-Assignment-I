@@ -1,0 +1,92 @@
+{
+  "adhoc_documents": {
+    "confidential": 1,
+    "pii_in_text": {
+      "SECRET": 1
+    },
+    "rows": 3
+  },
+  "interviews": {
+    "event_time": {
+      "max": "2026-11-21",
+      "min": "2026-11-20"
+    },
+    "missing": {
+      "competency": 0,
+      "employee_id": 0,
+      "rating": 0
+    },
+    "rating_range": [
+      1,
+      5
+    ],
+    "rows": 6
+  },
+  "jd_catalog": {
+    "rows": 4,
+    "statuses": [
+      "active",
+      "retired"
+    ]
+  },
+  "learning_catalog": {
+    "rows": 18,
+    "rubric_version": "2026.3"
+  },
+  "poc_briefs": {
+    "deadline": {
+      "max": "2027-02-05",
+      "min": "2027-02-05"
+    },
+    "missing": {
+      "brief_id": 0,
+      "deadline": 0,
+      "required_stack": 0
+    },
+    "rows": 1
+  },
+  "profiles": {
+    "distinct_employees": 4,
+    "missing": {
+      "employee_id": 0,
+      "jd_version": 1,
+      "target_jd_id": 0,
+      "track": 0
+    },
+    "pii_in_nested_text": {
+      "PHONE_IN": 1
+    },
+    "pii_in_text": {
+      "AADHAAR": 1,
+      "EMAIL": 2,
+      "PAN": 1,
+      "PHONE_IN": 2
+    },
+    "rows": 4
+  },
+  "schedule_events": {
+    "event_types": [
+      "approved_leave",
+      "release_crunch"
+    ],
+    "missing": {
+      "employee_id": 0,
+      "end_date": 0,
+      "event_type": 0,
+      "start_date": 0
+    },
+    "rows": 3
+  },
+  "week1_notes": {
+    "event_time": {
+      "max": "2027-03-01",
+      "min": "2026-12-04"
+    },
+    "missing": {
+      "employee_id": 0,
+      "note": 0
+    },
+    "pii_in_text": {},
+    "rows": 4
+  }
+}

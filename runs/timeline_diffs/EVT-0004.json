@@ -1,0 +1,57 @@
+{
+  "capacity_features_after": {
+    "high_load_weeks": 3,
+    "weekly_capacity_mean": 5.0769
+  },
+  "capacity_features_before": {
+    "high_load_weeks": 2,
+    "weekly_capacity_mean": 5.3846
+  },
+  "deadline_after": null,
+  "deadline_before": null,
+  "deadline_met_after": null,
+  "deadline_met_before": null,
+  "employee_id": "E2001",
+  "event_id": "EVT-0004",
+  "from_version": 1,
+  "latency_ms": 0.89,
+  "modules": [
+    {
+      "changed": false,
+      "module_id": "L10",
+      "new_checkpoint": "2026-12-18",
+      "new_end_week": 1,
+      "new_start_week": 0,
+      "old_checkpoint": "2026-12-18",
+      "old_end_week": 1,
+      "old_start_week": 0,
+      "shift_weeks": 0
+    },
+    {
+      "changed": true,
+      "module_id": "L04",
+      "new_checkpoint": "2027-01-15",
+      "new_end_week": 5,
+      "new_start_week": 2,
+      "old_checkpoint": "2027-01-08",
+      "old_end_week": 4,
+      "old_start_week": 2,
+      "shift_weeks": 1
+    },
+    {
+      "changed": true,
+      "module_id": "L09",
+      "new_checkpoint": "2027-01-29",
+      "new_end_week": 7,
+      "new_start_week": 5,
+      "old_checkpoint": "2027-01-22",
+      "old_end_week": 6,
+      "old_start_week": 5,
+      "shift_weeks": 1
+    }
+  ],
+  "plan_end_after": "2027-01-29",
+  "plan_end_before": "2027-01-22",
+  "prerequisite_violations": [],
+  "to_version": 2
+}

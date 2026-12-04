@@ -1,0 +1,34 @@
+{
+  "decision_sha256": "db7d2396ed547c1a249a297d3281ccb5cf500e6356fafe85c5a6f679161f0331",
+  "flags": [
+    "pii_masked:PHONE_IN(1)",
+    "pii_masked:EMAIL(1)"
+  ],
+  "kind": "profile",
+  "reasons": [
+    "missing_mandatory:jd_version",
+    "jd_retired:JD-SWE-v1",
+    "sensitive_identifier:PAN",
+    "sensitive_identifier:AADHAAR",
+    "contradictory_feedback:python"
+  ],
+  "record_id": "E4001",
+  "routing": [
+    {
+      "action": "Complete the missing field in the source record and resubmit.",
+      "owner": "HR data steward"
+    },
+    {
+      "action": "Re-target the employee to the current JD version and resubmit.",
+      "owner": "L&D partner"
+    },
+    {
+      "action": "Remove the identifier from the source record and resubmit. It was never copied into silver.",
+      "owner": "HR data steward"
+    },
+    {
+      "action": "Reconcile the conflicting ratings before the plan is issued.",
+      "owner": "Hiring manager"
+    }
+  ]
+}

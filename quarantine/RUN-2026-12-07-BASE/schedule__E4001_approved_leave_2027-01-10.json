@@ -1,0 +1,20 @@
+{
+  "decision_sha256": "c82efb32f8f47cd24380b9fb3f08416e35abef425240340cc43c16312797d7a8",
+  "flags": [],
+  "kind": "schedule",
+  "reasons": [
+    "invalid_date_range:end 2027-01-02 before start 2027-01-10",
+    "unknown_employee:E4001"
+  ],
+  "record_id": "E4001:approved_leave:2027-01-10",
+  "routing": [
+    {
+      "action": "Correct the dates in the HRMS feed.",
+      "owner": "HRMS owner"
+    },
+    {
+      "action": "Check the employee id against the HR system.",
+      "owner": "HR data steward"
+    }
+  ]
+}

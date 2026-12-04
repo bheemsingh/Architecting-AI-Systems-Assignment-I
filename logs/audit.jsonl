@@ -1,0 +1,125 @@
+{"run_id": "RUN-2026-12-07-BASE", "stage": "ingest", "status": "started", "ts": "2026-12-04T10:21:07"}
+{"attempt": 1, "error": "transient read error on adhoc/kt_handover_E1001.txt", "label": "adhoc/kt_handover_E1001.txt", "run_id": "RUN-2026-12-07-BASE", "stage": "ingest", "status": "retry", "ts": "2026-12-04T10:21:07"}
+{"attempt": 2, "error": "transient read error on adhoc/kt_handover_E1001.txt", "label": "adhoc/kt_handover_E1001.txt", "run_id": "RUN-2026-12-07-BASE", "stage": "ingest", "status": "retry", "ts": "2026-12-04T10:21:07"}
+{"bytes": 363, "path": "adhoc/kt_handover_E1001.txt", "run_id": "RUN-2026-12-07-BASE", "sha256": "fafde57b29f4cb57e682a1c7d970de56c33ab83f04069007bebf6e7fa0f01874", "stage": "ingest", "status": "landed", "ts": "2026-12-04T10:21:08"}
+{"bytes": 262, "path": "adhoc/meeting_notes_E2001.txt", "run_id": "RUN-2026-12-07-BASE", "sha256": "ef3e6d36bde6ab52e71459e2d2f3cffbc44a4b6010cdc9c8a6f1f27731323928", "stage": "ingest", "status": "landed", "ts": "2026-12-04T10:21:08"}
+{"bytes": 278, "path": "adhoc/poc_kickoff_transcript.txt", "run_id": "RUN-2026-12-07-BASE", "sha256": "c5d19a21e98b2b08dae0e372ecdf3be05a3362d81c2f0e85020cb442e1a4772e", "stage": "ingest", "status": "landed", "ts": "2026-12-04T10:21:08"}
+{"bytes": 1368, "path": "catalog/jd_catalog.json", "run_id": "RUN-2026-12-07-BASE", "sha256": "93e76c20d38402ae15b400717f5cec289313304adfec740e3f818d544cb8228f", "stage": "ingest", "status": "landed", "ts": "2026-12-04T10:21:08"}
+{"bytes": 16797, "path": "catalog/learning_catalog.json", "run_id": "RUN-2026-12-07-BASE", "sha256": "145f01525add02f855ef620381a7fa996f246ad21a5f3bc4daa0db0c4f975ff6", "stage": "ingest", "status": "landed", "ts": "2026-12-04T10:21:08"}
+{"bytes": 1175, "path": "hr/interview_feedback.json", "run_id": "RUN-2026-12-07-BASE", "sha256": "42aa619337c946023d845dd34476f399039c2562633f88dd6f1ee9fa4fe64fde", "stage": "ingest", "status": "landed", "ts": "2026-12-04T10:21:08"}
+{"bytes": 3492, "path": "hr/profiles.json", "run_id": "RUN-2026-12-07-BASE", "sha256": "4ab93855783cff217225f1f7431477ea3cb3fb6d8774822bbc8a0580bb20474c", "stage": "ingest", "status": "landed", "ts": "2026-12-04T10:21:08"}
+{"bytes": 858, "path": "hr/week1_notes.json", "run_id": "RUN-2026-12-07-BASE", "sha256": "030a4d7a4ed8c635435ddb85fbefa86480354d316790c71276c99d8989b669c4", "stage": "ingest", "status": "landed", "ts": "2026-12-04T10:21:08"}
+{"bytes": 149, "path": "hrms/plan_progress.csv", "run_id": "RUN-2026-12-07-BASE", "sha256": "cb243c6f1e33a9cb77a8d15711bd0001df29c3aec5923b7be4240da3291b926e", "stage": "ingest", "status": "landed", "ts": "2026-12-04T10:21:08"}
+{"bytes": 288, "path": "hrms/schedule_events.csv", "run_id": "RUN-2026-12-07-BASE", "sha256": "bbc0bdd7a0cfa1a97e9841b798d5eeb13953f7c30eb71d1aa50b2792300fa5ee", "stage": "ingest", "status": "landed", "ts": "2026-12-04T10:21:08"}
+{"bytes": 400, "path": "poc/poc_briefs.json", "run_id": "RUN-2026-12-07-BASE", "sha256": "de87795697de4ef29f1004d769ae68172e4808d13a58527465c0754d6b57f278", "stage": "ingest", "status": "landed", "ts": "2026-12-04T10:21:08"}
+{"dataset_version": "bf71eb319362ea91cbbf67c2c5ce574c66fecbf474dd6ef913daca47f6642eb6", "files": 11, "run_id": "RUN-2026-12-07-BASE", "stage": "ingest", "status": "completed", "ts": "2026-12-04T10:21:08"}
+{"duration_ms": 675.6, "run_id": "RUN-2026-12-07-BASE", "stage": "ingest", "status": "completed", "ts": "2026-12-04T10:21:08"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "load_bronze", "status": "started", "ts": "2026-12-04T10:21:08"}
+{"duration_ms": 1.4, "run_id": "RUN-2026-12-07-BASE", "stage": "load_bronze", "status": "completed", "ts": "2026-12-04T10:21:08"}
+{"run_id": "RUN-2026-12-07-BASE", "sources": ["adhoc_documents", "interviews", "jd_catalog", "learning_catalog", "poc_briefs", "profiles", "schedule_events", "week1_notes"], "stage": "profile", "status": "completed", "ts": "2026-12-04T10:21:08"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "started", "ts": "2026-12-04T10:21:08"}
+{"competencies": ["python"], "employee_id": "E4001", "kind": "contradictory_feedback", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "flag", "ts": "2026-12-04T10:21:08"}
+{"employee_id": "E1001", "kind": "schedule_fallback", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "flag", "ts": "2026-12-04T10:21:08"}
+{"kind": "profile", "reasons": ["missing_mandatory:jd_version", "jd_retired:JD-SWE-v1", "sensitive_identifier:PAN", "sensitive_identifier:AADHAAR", "contradictory_feedback:python"], "record_id": "E4001", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "quarantined", "ts": "2026-12-04T10:21:08"}
+{"kind": "interview", "reasons": ["orphan_employee:E4001 (profile not accepted)"], "record_id": "E4001:python:Panel A", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "quarantined", "ts": "2026-12-04T10:21:08"}
+{"kind": "interview", "reasons": ["orphan_employee:E4001 (profile not accepted)"], "record_id": "E4001:python:Panel B", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "quarantined", "ts": "2026-12-04T10:21:08"}
+{"kind": "schedule", "reasons": ["invalid_date_range:end 2027-01-02 before start 2027-01-10", "unknown_employee:E4001"], "record_id": "E4001:approved_leave:2027-01-10", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "quarantined", "ts": "2026-12-04T10:21:08"}
+{"flags": ["pii_masked:PHONE_IN(1)", "pii_masked:EMAIL(1)", "schedule_feed_missing:fallback_base_capacity"], "kind": "profile", "record_id": "E1001", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass_flagged", "ts": "2026-12-04T10:21:08"}
+{"flags": ["appraisals_excluded_current_year:1", "pii_masked:PHONE_IN(1)", "feedback_360_excluded_as_of:1"], "kind": "profile", "record_id": "E2001", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass_flagged", "ts": "2026-12-04T10:21:08"}
+{"flags": [], "kind": "profile", "record_id": "E3001", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T10:21:08"}
+{"flags": [], "kind": "interview", "record_id": "E1001:python:Hiring Manager", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T10:21:08"}
+{"flags": [], "kind": "interview", "record_id": "E1001:docker:Panel", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T10:21:08"}
+{"flags": [], "kind": "interview", "record_id": "E1001:cloud:Panel", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T10:21:08"}
+{"flags": [], "kind": "interview", "record_id": "E1001:system-design:Panel", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T10:21:08"}
+{"flags": [], "kind": "week1", "record_id": "E1001:week1:0", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T10:21:08"}
+{"flags": [], "kind": "week1", "record_id": "E1001:week1:1", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T10:21:08"}
+{"flags": [], "kind": "week1", "record_id": "E1001:week1:2", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T10:21:08"}
+{"flags": [], "kind": "poc_brief", "record_id": "POC-2026-07", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T10:21:08"}
+{"flags": [], "kind": "schedule", "record_id": "E2001:release_crunch:2026-12-14", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T10:21:08"}
+{"flags": [], "kind": "schedule", "record_id": "E3001:approved_leave:2027-01-04", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T10:21:08"}
+{"flags": ["pii_masked:SECRET(1)"], "kind": "adhoc_doc", "record_id": "KT-0231", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass_flagged", "ts": "2026-12-04T10:21:08"}
+{"flags": [], "kind": "adhoc_doc", "record_id": "MN-1177", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T10:21:08"}
+{"flags": [], "kind": "adhoc_doc", "record_id": "TR-0455", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T10:21:08"}
+{"counts": {"excluded_as_of": 1, "pass": 13, "pass_flagged": 3, "quarantine": 4}, "quarantined": 4, "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "completed", "ts": "2026-12-04T10:21:08"}
+{"duration_ms": 6.2, "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "completed", "ts": "2026-12-04T10:21:08"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "silver", "status": "started", "ts": "2026-12-04T10:21:08"}
+{"duration_ms": 10.0, "run_id": "RUN-2026-12-07-BASE", "stage": "silver", "status": "completed", "ts": "2026-12-04T10:21:08"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "features", "status": "started", "ts": "2026-12-04T10:21:08"}
+{"compared": "offline CSV vs online row", "employees": ["E1001", "E2001", "E3001"], "run_id": "RUN-2026-12-07-BASE", "stage": "features", "status": "skew_check_passed", "ts": "2026-12-04T10:21:08"}
+{"check": "fit and gap features identical with and without schedule events", "employees": ["E1001", "E2001", "E3001"], "run_id": "RUN-2026-12-07-BASE", "stage": "features", "status": "fairness_parity_passed", "ts": "2026-12-04T10:21:08"}
+{"duration_ms": 21.0, "run_id": "RUN-2026-12-07-BASE", "stage": "features", "status": "completed", "ts": "2026-12-04T10:21:08"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "plans", "status": "started", "ts": "2026-12-04T10:21:08"}
+{"employee_id": "E1001", "flags": ["capacity_fallback:base_hours_per_week", "pii_masked:EMAIL(1)", "pii_masked:PHONE_IN(1)", "planner_notes:1", "schedule_feed_missing:fallback_base_capacity"], "plan_id": "PLN-E1001-NEW_HIRE", "plan_status": "DRAFT_PENDING_HUMAN_APPROVAL", "run_id": "RUN-2026-12-07-BASE", "stage": "plans", "status": "generated", "ts": "2026-12-04T10:21:08", "version": 1}
+{"employee_id": "E2001", "flags": ["appraisals_excluded_current_year:1", "feedback_360_excluded_as_of:1", "pii_masked:PHONE_IN(1)"], "plan_id": "PLN-E2001-PROMOTION", "plan_status": "DRAFT_PENDING_HUMAN_APPROVAL", "run_id": "RUN-2026-12-07-BASE", "stage": "plans", "status": "generated", "ts": "2026-12-04T10:21:08", "version": 1}
+{"employee_id": "E3001", "flags": ["deadline_risk", "planner_notes:1", "poc_stack_unconfirmed:azure,docker"], "plan_id": "PLN-E3001-ASSIGNMENT_POC", "plan_status": "DRAFT_PENDING_HUMAN_APPROVAL", "run_id": "RUN-2026-12-07-BASE", "stage": "plans", "status": "generated", "ts": "2026-12-04T10:21:08", "version": 1}
+{"duration_ms": 13.4, "run_id": "RUN-2026-12-07-BASE", "stage": "plans", "status": "completed", "ts": "2026-12-04T10:21:08"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "gold", "status": "started", "ts": "2026-12-04T10:21:08"}
+{"duration_ms": 1.7, "run_id": "RUN-2026-12-07-BASE", "stage": "gold", "status": "completed", "ts": "2026-12-04T10:21:08"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "monitor", "status": "started", "ts": "2026-12-04T10:21:08"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "monitor", "status": "completed", "triggers": 4, "ts": "2026-12-04T10:21:08"}
+{"duration_ms": 1.2, "run_id": "RUN-2026-12-07-BASE", "stage": "monitor", "status": "completed", "ts": "2026-12-04T10:21:08"}
+{"employee_id": "E1001", "event_id": "EVT-0001", "from_version": 1, "latency_ms": 1.67, "max_shift_weeks": 2, "run_id": "EVT-20261204-102108", "stage": "schedule_listener", "status": "applied", "to_version": 2, "ts": "2026-12-04T10:21:08"}
+{"employee_id": "E3001", "event_id": "EVT-0002", "from_version": 1, "latency_ms": 1.29, "max_shift_weeks": 0, "run_id": "EVT-20261204-102108", "stage": "schedule_listener", "status": "applied", "to_version": 2, "ts": "2026-12-04T10:21:08"}
+{"event_id": "EVT-0003", "reasons": ["unknown_employee:E4001", "invalid_date_range:end 2027-01-02 before start 2027-01-10"], "run_id": "EVT-20261204-102108", "stage": "schedule_listener", "status": "rejected", "ts": "2026-12-04T10:21:08"}
+{"employee_id": "E2001", "event_id": "EVT-0004", "from_version": 1, "latency_ms": 0.89, "max_shift_weeks": 1, "run_id": "EVT-20261204-102108", "stage": "schedule_listener", "status": "applied", "to_version": 2, "ts": "2026-12-04T10:21:08"}
+{"days": 30, "folders": [], "run_id": "PURGE-20261204-102114", "stage": "retention", "status": "dry_run", "ts": "2026-12-04T10:21:14"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "ingest", "status": "started", "ts": "2026-12-04T19:06:26"}
+{"attempt": 1, "error": "transient read error on adhoc/kt_handover_E1001.txt", "label": "adhoc/kt_handover_E1001.txt", "run_id": "RUN-2026-12-07-BASE", "stage": "ingest", "status": "retry", "ts": "2026-12-04T19:06:26"}
+{"attempt": 2, "error": "transient read error on adhoc/kt_handover_E1001.txt", "label": "adhoc/kt_handover_E1001.txt", "run_id": "RUN-2026-12-07-BASE", "stage": "ingest", "status": "retry", "ts": "2026-12-04T19:06:26"}
+{"bytes": 363, "path": "adhoc/kt_handover_E1001.txt", "run_id": "RUN-2026-12-07-BASE", "sha256": "fafde57b29f4cb57e682a1c7d970de56c33ab83f04069007bebf6e7fa0f01874", "stage": "ingest", "status": "landed", "ts": "2026-12-04T19:06:27"}
+{"bytes": 262, "path": "adhoc/meeting_notes_E2001.txt", "run_id": "RUN-2026-12-07-BASE", "sha256": "ef3e6d36bde6ab52e71459e2d2f3cffbc44a4b6010cdc9c8a6f1f27731323928", "stage": "ingest", "status": "landed", "ts": "2026-12-04T19:06:27"}
+{"bytes": 278, "path": "adhoc/poc_kickoff_transcript.txt", "run_id": "RUN-2026-12-07-BASE", "sha256": "c5d19a21e98b2b08dae0e372ecdf3be05a3362d81c2f0e85020cb442e1a4772e", "stage": "ingest", "status": "landed", "ts": "2026-12-04T19:06:27"}
+{"bytes": 1368, "path": "catalog/jd_catalog.json", "run_id": "RUN-2026-12-07-BASE", "sha256": "93e76c20d38402ae15b400717f5cec289313304adfec740e3f818d544cb8228f", "stage": "ingest", "status": "landed", "ts": "2026-12-04T19:06:27"}
+{"bytes": 16797, "path": "catalog/learning_catalog.json", "run_id": "RUN-2026-12-07-BASE", "sha256": "145f01525add02f855ef620381a7fa996f246ad21a5f3bc4daa0db0c4f975ff6", "stage": "ingest", "status": "landed", "ts": "2026-12-04T19:06:27"}
+{"bytes": 1175, "path": "hr/interview_feedback.json", "run_id": "RUN-2026-12-07-BASE", "sha256": "42aa619337c946023d845dd34476f399039c2562633f88dd6f1ee9fa4fe64fde", "stage": "ingest", "status": "landed", "ts": "2026-12-04T19:06:27"}
+{"bytes": 3492, "path": "hr/profiles.json", "run_id": "RUN-2026-12-07-BASE", "sha256": "4ab93855783cff217225f1f7431477ea3cb3fb6d8774822bbc8a0580bb20474c", "stage": "ingest", "status": "landed", "ts": "2026-12-04T19:06:27"}
+{"bytes": 858, "path": "hr/week1_notes.json", "run_id": "RUN-2026-12-07-BASE", "sha256": "030a4d7a4ed8c635435ddb85fbefa86480354d316790c71276c99d8989b669c4", "stage": "ingest", "status": "landed", "ts": "2026-12-04T19:06:27"}
+{"bytes": 149, "path": "hrms/plan_progress.csv", "run_id": "RUN-2026-12-07-BASE", "sha256": "cb243c6f1e33a9cb77a8d15711bd0001df29c3aec5923b7be4240da3291b926e", "stage": "ingest", "status": "landed", "ts": "2026-12-04T19:06:27"}
+{"bytes": 288, "path": "hrms/schedule_events.csv", "run_id": "RUN-2026-12-07-BASE", "sha256": "bbc0bdd7a0cfa1a97e9841b798d5eeb13953f7c30eb71d1aa50b2792300fa5ee", "stage": "ingest", "status": "landed", "ts": "2026-12-04T19:06:27"}
+{"bytes": 400, "path": "poc/poc_briefs.json", "run_id": "RUN-2026-12-07-BASE", "sha256": "de87795697de4ef29f1004d769ae68172e4808d13a58527465c0754d6b57f278", "stage": "ingest", "status": "landed", "ts": "2026-12-04T19:06:27"}
+{"dataset_version": "bf71eb319362ea91cbbf67c2c5ce574c66fecbf474dd6ef913daca47f6642eb6", "files": 11, "run_id": "RUN-2026-12-07-BASE", "stage": "ingest", "status": "completed", "ts": "2026-12-04T19:06:27"}
+{"duration_ms": 640.2, "run_id": "RUN-2026-12-07-BASE", "stage": "ingest", "status": "completed", "ts": "2026-12-04T19:06:27"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "load_bronze", "status": "started", "ts": "2026-12-04T19:06:27"}
+{"duration_ms": 4.2, "run_id": "RUN-2026-12-07-BASE", "stage": "load_bronze", "status": "completed", "ts": "2026-12-04T19:06:27"}
+{"run_id": "RUN-2026-12-07-BASE", "sources": ["adhoc_documents", "interviews", "jd_catalog", "learning_catalog", "poc_briefs", "profiles", "schedule_events", "week1_notes"], "stage": "profile", "status": "completed", "ts": "2026-12-04T19:06:27"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "started", "ts": "2026-12-04T19:06:27"}
+{"competencies": ["python"], "employee_id": "E4001", "kind": "contradictory_feedback", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "flag", "ts": "2026-12-04T19:06:27"}
+{"employee_id": "E1001", "kind": "schedule_fallback", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "flag", "ts": "2026-12-04T19:06:27"}
+{"kind": "profile", "reasons": ["missing_mandatory:jd_version", "jd_retired:JD-SWE-v1", "sensitive_identifier:PAN", "sensitive_identifier:AADHAAR", "contradictory_feedback:python"], "record_id": "E4001", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "quarantined", "ts": "2026-12-04T19:06:27"}
+{"kind": "interview", "reasons": ["orphan_employee:E4001 (profile not accepted)"], "record_id": "E4001:python:Panel A", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "quarantined", "ts": "2026-12-04T19:06:27"}
+{"kind": "interview", "reasons": ["orphan_employee:E4001 (profile not accepted)"], "record_id": "E4001:python:Panel B", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "quarantined", "ts": "2026-12-04T19:06:27"}
+{"kind": "schedule", "reasons": ["invalid_date_range:end 2027-01-02 before start 2027-01-10", "unknown_employee:E4001"], "record_id": "E4001:approved_leave:2027-01-10", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "quarantined", "ts": "2026-12-04T19:06:27"}
+{"flags": ["pii_masked:PHONE_IN(1)", "pii_masked:EMAIL(1)", "schedule_feed_missing:fallback_base_capacity"], "kind": "profile", "record_id": "E1001", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass_flagged", "ts": "2026-12-04T19:06:27"}
+{"flags": ["appraisals_excluded_current_year:1", "pii_masked:PHONE_IN(1)", "feedback_360_excluded_as_of:1"], "kind": "profile", "record_id": "E2001", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass_flagged", "ts": "2026-12-04T19:06:27"}
+{"flags": [], "kind": "profile", "record_id": "E3001", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T19:06:27"}
+{"flags": [], "kind": "interview", "record_id": "E1001:python:Hiring Manager", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T19:06:27"}
+{"flags": [], "kind": "interview", "record_id": "E1001:docker:Panel", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T19:06:27"}
+{"flags": [], "kind": "interview", "record_id": "E1001:cloud:Panel", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T19:06:27"}
+{"flags": [], "kind": "interview", "record_id": "E1001:system-design:Panel", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T19:06:27"}
+{"flags": [], "kind": "week1", "record_id": "E1001:week1:0", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T19:06:27"}
+{"flags": [], "kind": "week1", "record_id": "E1001:week1:1", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T19:06:27"}
+{"flags": [], "kind": "week1", "record_id": "E1001:week1:2", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T19:06:27"}
+{"flags": [], "kind": "poc_brief", "record_id": "POC-2026-07", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T19:06:27"}
+{"flags": [], "kind": "schedule", "record_id": "E2001:release_crunch:2026-12-14", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T19:06:27"}
+{"flags": [], "kind": "schedule", "record_id": "E3001:approved_leave:2027-01-04", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T19:06:27"}
+{"flags": ["pii_masked:SECRET(1)"], "kind": "adhoc_doc", "record_id": "KT-0231", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass_flagged", "ts": "2026-12-04T19:06:27"}
+{"flags": [], "kind": "adhoc_doc", "record_id": "MN-1177", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T19:06:27"}
+{"flags": [], "kind": "adhoc_doc", "record_id": "TR-0455", "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "pass", "ts": "2026-12-04T19:06:27"}
+{"counts": {"excluded_as_of": 1, "pass": 13, "pass_flagged": 3, "quarantine": 4}, "quarantined": 4, "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "completed", "ts": "2026-12-04T19:06:27"}
+{"duration_ms": 26.3, "run_id": "RUN-2026-12-07-BASE", "stage": "quality", "status": "completed", "ts": "2026-12-04T19:06:27"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "silver", "status": "started", "ts": "2026-12-04T19:06:27"}
+{"duration_ms": 70.6, "run_id": "RUN-2026-12-07-BASE", "stage": "silver", "status": "completed", "ts": "2026-12-04T19:06:27"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "features", "status": "started", "ts": "2026-12-04T19:06:27"}
+{"compared": "offline CSV vs online row", "employees": ["E1001", "E2001", "E3001"], "run_id": "RUN-2026-12-07-BASE", "stage": "features", "status": "skew_check_passed", "ts": "2026-12-04T19:06:27"}
+{"check": "fit and gap features identical with and without schedule events", "employees": ["E1001", "E2001", "E3001"], "run_id": "RUN-2026-12-07-BASE", "stage": "features", "status": "fairness_parity_passed", "ts": "2026-12-04T19:06:27"}
+{"duration_ms": 62.2, "run_id": "RUN-2026-12-07-BASE", "stage": "features", "status": "completed", "ts": "2026-12-04T19:06:27"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "plans", "status": "started", "ts": "2026-12-04T19:06:27"}
+{"active_version": 2, "employee_id": "E1001", "reason": "event-driven version newer than as-of 2026-12-07 (latest event 2026-12-08)", "run_id": "RUN-2026-12-07-BASE", "stage": "plans", "status": "not_superseded", "ts": "2026-12-04T19:06:27"}
+{"active_version": 2, "employee_id": "E2001", "reason": "event-driven version newer than as-of 2026-12-07 (latest event 2026-12-10)", "run_id": "RUN-2026-12-07-BASE", "stage": "plans", "status": "not_superseded", "ts": "2026-12-04T19:06:27"}
+{"active_version": 2, "employee_id": "E3001", "reason": "event-driven version newer than as-of 2026-12-07 (latest event 2026-12-09)", "run_id": "RUN-2026-12-07-BASE", "stage": "plans", "status": "not_superseded", "ts": "2026-12-04T19:06:27"}
+{"duration_ms": 5.3, "run_id": "RUN-2026-12-07-BASE", "stage": "plans", "status": "completed", "ts": "2026-12-04T19:06:27"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "gold", "status": "started", "ts": "2026-12-04T19:06:27"}
+{"duration_ms": 4.7, "run_id": "RUN-2026-12-07-BASE", "stage": "gold", "status": "completed", "ts": "2026-12-04T19:06:27"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "monitor", "status": "started", "ts": "2026-12-04T19:06:27"}
+{"run_id": "RUN-2026-12-07-BASE", "stage": "monitor", "status": "completed", "triggers": 4, "ts": "2026-12-04T19:06:27"}
+{"duration_ms": 7.5, "run_id": "RUN-2026-12-07-BASE", "stage": "monitor", "status": "completed", "ts": "2026-12-04T19:06:27"}

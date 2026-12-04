@@ -1,0 +1,50 @@
+[
+  {
+    "employee_id": "E1001",
+    "reviewer_role": "Hiring Manager",
+    "competency": "python",
+    "rating": 5,
+    "comment": "Strong Python; clean code.",
+    "event_time": "2026-11-20"
+  },
+  {
+    "employee_id": "E1001",
+    "reviewer_role": "Panel",
+    "competency": "docker",
+    "rating": 2,
+    "comment": "Limited containerisation experience.",
+    "event_time": "2026-11-20"
+  },
+  {
+    "employee_id": "E1001",
+    "reviewer_role": "Panel",
+    "competency": "cloud",
+    "rating": 2,
+    "comment": "No cloud exposure yet.",
+    "event_time": "2026-11-20"
+  },
+  {
+    "employee_id": "E1001",
+    "reviewer_role": "Panel",
+    "competency": "system-design",
+    "rating": 3,
+    "comment": "Basic design answers.",
+    "event_time": "2026-11-20"
+  },
+  {
+    "employee_id": "E4001",
+    "reviewer_role": "Panel A",
+    "competency": "python",
+    "rating": 5,
+    "comment": "Excellent.",
+    "event_time": "2026-11-21"
+  },
+  {
+    "employee_id": "E4001",
+    "reviewer_role": "Panel B",
+    "competency": "python",
+    "rating": 1,
+    "comment": "Weak fundamentals.",
+    "event_time": "2026-11-21"
+  }
+]

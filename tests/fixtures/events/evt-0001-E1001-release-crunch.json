@@ -1,0 +1,11 @@
+{
+  "event_id": "EVT-0001",
+  "employee_id": "E1001",
+  "event_type": "release_crunch",
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-27",
+  "learning_hours_per_week": 1.5,
+  "event_time": "2026-12-08",
+  "source": "release-calendar",
+  "note": "Two-week release crunch: learning drops from 6 h/week to 1.5 h/week"
+}

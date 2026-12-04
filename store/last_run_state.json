@@ -1,0 +1,11 @@
+{
+  "catalog_sha256": "6603802583161e1d0a1f524b840937be446c9c241455cea264c6a179306b487a",
+  "jd_versions": {
+    "JD-PLAT-DEV-v1": "1.0:active",
+    "JD-SSWE-v2": "2.0:active",
+    "JD-SWE-v1": "1.0:retired",
+    "JD-SWE-v3": "3.0:active"
+  },
+  "registry_sha256": "f3161af8af83e3bc5269c7017ba55d9b4568e9e1759120cdf1249b54c06ad9e3",
+  "run_id": "RUN-2026-12-07-BASE"
+}

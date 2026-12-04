@@ -1,0 +1,125 @@
+﻿{
+  "plan_id": "PLN-E2001-PROMOTION",
+  "version": 2,
+  "status": "DRAFT_PENDING_HUMAN_APPROVAL",
+  "as_of": "2026-12-07",
+  "track": "PROMOTION",
+  "total_hours": 34,
+  "plan_end": "2027-01-29",
+  "modules": [
+    {
+      "module_id": "L10",
+      "title": "Mentoring and technical leadership",
+      "hours": 8,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-18",
+      "evaluation": {
+        "date": "2026-12-18",
+        "type": "document_review",
+        "deliverable": "Mentoring plan and a log of two review sessions",
+        "criteria": [
+          {
+            "name": "Problem framing",
+            "weight": 25
+          },
+          {
+            "name": "Quality of the design or plan",
+            "weight": 35
+          },
+          {
+            "name": "Trade-offs and risks discussed",
+            "weight": 25
+          },
+          {
+            "name": "Clarity",
+            "weight": 15
+          }
+        ],
+        "pass_threshold": 75,
+        "reviewer_role": "Manager",
+        "rubric_score": null,
+        "reviewer_signoff": {
+          "status": "pending",
+          "signed_by": null,
+          "signed_at": null
+        }
+      }
+    },
+    {
+      "module_id": "L04",
+      "title": "Kubernetes basics",
+      "hours": 14,
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-15",
+      "evaluation": {
+        "date": "2027-01-15",
+        "type": "hands_on",
+        "deliverable": "Deploy a service to a cluster with a rolling update",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ],
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "rubric_score": null,
+        "reviewer_signoff": {
+          "status": "pending",
+          "signed_by": null,
+          "signed_at": null
+        }
+      }
+    },
+    {
+      "module_id": "L09",
+      "title": "System design fundamentals",
+      "hours": 12,
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-29",
+      "evaluation": {
+        "date": "2027-01-29",
+        "type": "document_review",
+        "deliverable": "Design document reviewed against the rubric",
+        "criteria": [
+          {
+            "name": "Problem framing",
+            "weight": 25
+          },
+          {
+            "name": "Quality of the design or plan",
+            "weight": 35
+          },
+          {
+            "name": "Trade-offs and risks discussed",
+            "weight": 25
+          },
+          {
+            "name": "Clarity",
+            "weight": 15
+          }
+        ],
+        "pass_threshold": 75,
+        "reviewer_role": "Manager",
+        "rubric_score": null,
+        "reviewer_signoff": {
+          "status": "pending",
+          "signed_by": null,
+          "signed_at": null
+        }
+      }
+    }
+  ]
+}

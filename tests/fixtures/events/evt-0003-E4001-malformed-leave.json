@@ -1,0 +1,10 @@
+{
+  "event_id": "EVT-0003",
+  "employee_id": "E4001",
+  "event_type": "approved_leave",
+  "start_date": "2027-01-10",
+  "end_date": "2027-01-02",
+  "learning_hours_per_week": 1.5,
+  "event_time": "2026-12-09",
+  "source": "hrms"
+}

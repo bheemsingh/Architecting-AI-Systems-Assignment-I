@@ -1,0 +1,10 @@
+{
+  "event_id": "EVT-0002",
+  "employee_id": "E3001",
+  "event_type": "deadline_shift",
+  "brief_id": "POC-2026-07",
+  "new_deadline": "2027-02-19",
+  "event_time": "2026-12-09",
+  "source": "poc-board",
+  "note": "Platform board moves the PoC demo from 5 Feb to 19 Feb 2027"
+}

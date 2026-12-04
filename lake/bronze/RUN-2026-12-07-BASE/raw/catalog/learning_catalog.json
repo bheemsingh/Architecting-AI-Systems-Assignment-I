@@ -1,0 +1,686 @@
+{
+  "rubric_version": "2026.3",
+  "modules": [
+    {
+      "module_id": "L01",
+      "title": "Git branching and code review",
+      "skills": [
+        "git",
+        "code-review"
+      ],
+      "prerequisites": [],
+      "hours": 6,
+      "evaluation": {
+        "deliverable": "Pull request with two reviewed commits",
+        "pass_threshold": 70,
+        "reviewer_role": "Tech Lead",
+        "type": "hands_on",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ]
+      },
+      "tracks": [
+        "NEW_HIRE",
+        "PROMOTION",
+        "ASSIGNMENT_POC"
+      ]
+    },
+    {
+      "module_id": "L02",
+      "title": "Python testing with pytest",
+      "skills": [
+        "unit-testing",
+        "python"
+      ],
+      "prerequisites": [
+        "L01"
+      ],
+      "hours": 8,
+      "evaluation": {
+        "deliverable": "Test suite with at least 80% coverage on a sample module",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "type": "hands_on",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ]
+      },
+      "tracks": [
+        "NEW_HIRE",
+        "PROMOTION"
+      ]
+    },
+    {
+      "module_id": "L03",
+      "title": "Docker fundamentals",
+      "skills": [
+        "docker"
+      ],
+      "prerequisites": [
+        "L01"
+      ],
+      "hours": 10,
+      "evaluation": {
+        "deliverable": "Containerise a service and run it locally",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "type": "hands_on",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ]
+      },
+      "tracks": [
+        "NEW_HIRE",
+        "PROMOTION",
+        "ASSIGNMENT_POC"
+      ]
+    },
+    {
+      "module_id": "L04",
+      "title": "Kubernetes basics",
+      "skills": [
+        "kubernetes"
+      ],
+      "prerequisites": [
+        "L03"
+      ],
+      "hours": 14,
+      "evaluation": {
+        "deliverable": "Deploy a service to a cluster with a rolling update",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "type": "hands_on",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ]
+      },
+      "tracks": [
+        "PROMOTION",
+        "ASSIGNMENT_POC"
+      ]
+    },
+    {
+      "module_id": "L05",
+      "title": "Cloud foundations (Azure)",
+      "skills": [
+        "cloud",
+        "azure"
+      ],
+      "prerequisites": [],
+      "hours": 10,
+      "evaluation": {
+        "deliverable": "Provision a resource group and a VM with the CLI",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "type": "hands_on",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ]
+      },
+      "tracks": [
+        "NEW_HIRE",
+        "ASSIGNMENT_POC"
+      ]
+    },
+    {
+      "module_id": "L06",
+      "title": "Azure Kubernetes Service",
+      "skills": [
+        "kubernetes",
+        "azure"
+      ],
+      "prerequisites": [
+        "L04",
+        "L05"
+      ],
+      "hours": 12,
+      "evaluation": {
+        "deliverable": "Deploy an application on AKS with ingress",
+        "pass_threshold": 75,
+        "reviewer_role": "Manager",
+        "type": "hands_on",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ]
+      },
+      "tracks": [
+        "ASSIGNMENT_POC",
+        "PROMOTION"
+      ]
+    },
+    {
+      "module_id": "L07",
+      "title": "Infrastructure as code (Terraform)",
+      "skills": [
+        "terraform"
+      ],
+      "prerequisites": [
+        "L05"
+      ],
+      "hours": 10,
+      "evaluation": {
+        "deliverable": "Terraform module that creates an AKS cluster",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "type": "hands_on",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ]
+      },
+      "tracks": [
+        "ASSIGNMENT_POC"
+      ]
+    },
+    {
+      "module_id": "L08",
+      "title": "Kafka streaming basics",
+      "skills": [
+        "kafka"
+      ],
+      "prerequisites": [],
+      "hours": 10,
+      "evaluation": {
+        "deliverable": "Producer and consumer demo with replay",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "type": "demo",
+        "criteria": [
+          {
+            "name": "Working demonstration",
+            "weight": 40
+          },
+          {
+            "name": "Handling of failures and edge cases",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of the design",
+            "weight": 25
+          },
+          {
+            "name": "Clarity and time keeping",
+            "weight": 15
+          }
+        ]
+      },
+      "tracks": [
+        "ASSIGNMENT_POC"
+      ]
+    },
+    {
+      "module_id": "L09",
+      "title": "System design fundamentals",
+      "skills": [
+        "system-design"
+      ],
+      "prerequisites": [],
+      "hours": 12,
+      "evaluation": {
+        "deliverable": "Design document reviewed against the rubric",
+        "pass_threshold": 75,
+        "reviewer_role": "Manager",
+        "type": "document_review",
+        "criteria": [
+          {
+            "name": "Problem framing",
+            "weight": 25
+          },
+          {
+            "name": "Quality of the design or plan",
+            "weight": 35
+          },
+          {
+            "name": "Trade-offs and risks discussed",
+            "weight": 25
+          },
+          {
+            "name": "Clarity",
+            "weight": 15
+          }
+        ]
+      },
+      "tracks": [
+        "PROMOTION"
+      ]
+    },
+    {
+      "module_id": "L10",
+      "title": "Mentoring and technical leadership",
+      "skills": [
+        "mentoring",
+        "technical-leadership"
+      ],
+      "prerequisites": [],
+      "hours": 8,
+      "evaluation": {
+        "deliverable": "Mentoring plan and a log of two review sessions",
+        "pass_threshold": 75,
+        "reviewer_role": "Manager",
+        "type": "document_review",
+        "criteria": [
+          {
+            "name": "Problem framing",
+            "weight": 25
+          },
+          {
+            "name": "Quality of the design or plan",
+            "weight": 35
+          },
+          {
+            "name": "Trade-offs and risks discussed",
+            "weight": 25
+          },
+          {
+            "name": "Clarity",
+            "weight": 15
+          }
+        ]
+      },
+      "tracks": [
+        "PROMOTION"
+      ]
+    },
+    {
+      "module_id": "L11",
+      "title": "CI/CD with Jenkins",
+      "skills": [
+        "ci-cd",
+        "jenkins"
+      ],
+      "prerequisites": [
+        "L01"
+      ],
+      "hours": 8,
+      "evaluation": {
+        "deliverable": "Pipeline that runs build, test and deploy",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "type": "hands_on",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ]
+      },
+      "tracks": [
+        "NEW_HIRE",
+        "PROMOTION",
+        "ASSIGNMENT_POC"
+      ]
+    },
+    {
+      "module_id": "L12",
+      "title": "Batch scheduling with Control-M",
+      "skills": [
+        "control-m",
+        "batch"
+      ],
+      "prerequisites": [],
+      "hours": 6,
+      "evaluation": {
+        "deliverable": "Create and run a job chain in the sandbox",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "type": "hands_on",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ]
+      },
+      "tracks": [
+        "NEW_HIRE"
+      ]
+    },
+    {
+      "module_id": "L13",
+      "title": "On-call and incident response",
+      "skills": [
+        "on-call",
+        "incident-management"
+      ],
+      "prerequisites": [],
+      "hours": 4,
+      "evaluation": {
+        "deliverable": "Shadow two on-call handovers and write an RCA",
+        "pass_threshold": 70,
+        "reviewer_role": "Manager",
+        "type": "shadowing",
+        "criteria": [
+          {
+            "name": "Participation in the sessions",
+            "weight": 30
+          },
+          {
+            "name": "Quality of the written record or RCA",
+            "weight": 40
+          },
+          {
+            "name": "Follow-up actions identified",
+            "weight": 30
+          }
+        ]
+      },
+      "tracks": [
+        "NEW_HIRE"
+      ]
+    },
+    {
+      "module_id": "L14",
+      "title": "Spring Boot services",
+      "skills": [
+        "spring-boot",
+        "java"
+      ],
+      "prerequisites": [],
+      "hours": 10,
+      "evaluation": {
+        "deliverable": "REST service with automated tests",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "type": "hands_on",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ]
+      },
+      "tracks": [
+        "ASSIGNMENT_POC"
+      ]
+    },
+    {
+      "module_id": "L15",
+      "title": "Oracle to PostgreSQL migration",
+      "skills": [
+        "postgresql",
+        "sql"
+      ],
+      "prerequisites": [],
+      "hours": 8,
+      "evaluation": {
+        "deliverable": "Migrate a schema and pass validation queries",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "type": "hands_on",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ]
+      },
+      "tracks": [
+        "PROMOTION"
+      ]
+    },
+    {
+      "module_id": "L16",
+      "title": "PoC delivery and demo practice",
+      "skills": [
+        "poc-delivery"
+      ],
+      "prerequisites": [
+        "L06"
+      ],
+      "hours": 4,
+      "evaluation": {
+        "deliverable": "Live 15-minute demo to the manager",
+        "pass_threshold": 75,
+        "reviewer_role": "Manager",
+        "type": "demo",
+        "criteria": [
+          {
+            "name": "Working demonstration",
+            "weight": 40
+          },
+          {
+            "name": "Handling of failures and edge cases",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of the design",
+            "weight": 25
+          },
+          {
+            "name": "Clarity and time keeping",
+            "weight": 15
+          }
+        ]
+      },
+      "tracks": [
+        "ASSIGNMENT_POC"
+      ]
+    },
+    {
+      "module_id": "L17",
+      "title": "REST API design",
+      "skills": [
+        "rest-apis"
+      ],
+      "prerequisites": [],
+      "hours": 6,
+      "evaluation": {
+        "deliverable": "Design and review an API specification",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "type": "document_review",
+        "criteria": [
+          {
+            "name": "Problem framing",
+            "weight": 25
+          },
+          {
+            "name": "Quality of the design or plan",
+            "weight": 35
+          },
+          {
+            "name": "Trade-offs and risks discussed",
+            "weight": 25
+          },
+          {
+            "name": "Clarity",
+            "weight": 15
+          }
+        ]
+      },
+      "tracks": [
+        "NEW_HIRE",
+        "PROMOTION"
+      ]
+    },
+    {
+      "module_id": "L18",
+      "title": "Agile delivery",
+      "skills": [
+        "agile"
+      ],
+      "prerequisites": [],
+      "hours": 4,
+      "evaluation": {
+        "deliverable": "Plan one sprint and record the retrospective",
+        "pass_threshold": 70,
+        "reviewer_role": "Tech Lead",
+        "type": "hands_on",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ]
+      },
+      "tracks": [
+        "NEW_HIRE",
+        "PROMOTION"
+      ]
+    }
+  ]
+}

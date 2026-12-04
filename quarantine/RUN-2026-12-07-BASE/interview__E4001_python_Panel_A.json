@@ -1,0 +1,15 @@
+{
+  "decision_sha256": "2a46ddeb5470824eb2861db65cfb9b6e5a635f075fa9466e6ef1d15367cdf20d",
+  "flags": [],
+  "kind": "interview",
+  "reasons": [
+    "orphan_employee:E4001 (profile not accepted)"
+  ],
+  "record_id": "E4001:python:Panel A",
+  "routing": [
+    {
+      "action": "The employee profile was not accepted. Fix the profile first; this record is held with it.",
+      "owner": "HR data steward"
+    }
+  ]
+}

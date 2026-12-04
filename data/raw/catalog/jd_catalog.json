@@ -1,0 +1,70 @@
+[
+  {
+    "jd_id": "JD-SWE-v1",
+    "role_name": "Software Engineer",
+    "version": "1.0",
+    "status": "retired",
+    "effective_from": "2022-01-01",
+    "required_skills": [
+      "python",
+      "sql",
+      "git"
+    ]
+  },
+  {
+    "jd_id": "JD-SWE-v3",
+    "role_name": "Software Engineer",
+    "version": "3.0",
+    "status": "active",
+    "effective_from": "2025-07-01",
+    "required_skills": [
+      "python",
+      "sql",
+      "git",
+      "rest-apis",
+      "unit-testing",
+      "docker",
+      "cloud",
+      "agile",
+      "ci-cd"
+    ]
+  },
+  {
+    "jd_id": "JD-SSWE-v2",
+    "role_name": "Senior Software Engineer",
+    "version": "2.0",
+    "status": "active",
+    "effective_from": "2026-04-01",
+    "required_skills": [
+      "python",
+      "sql",
+      "git",
+      "rest-apis",
+      "unit-testing",
+      "docker",
+      "kubernetes",
+      "cloud",
+      "system-design",
+      "mentoring",
+      "technical-leadership",
+      "ci-cd",
+      "agile"
+    ]
+  },
+  {
+    "jd_id": "JD-PLAT-DEV-v1",
+    "role_name": "Cloud Platform Engineer",
+    "version": "1.0",
+    "status": "active",
+    "effective_from": "2026-01-15",
+    "required_skills": [
+      "azure",
+      "kubernetes",
+      "terraform",
+      "kafka",
+      "docker",
+      "ci-cd",
+      "cloud"
+    ]
+  }
+]

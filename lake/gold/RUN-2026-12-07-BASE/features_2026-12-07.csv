@@ -1,0 +1,4 @@
+as_of,employee_id,appraisal_score_norm,high_load_weeks,improvement_severity,interview_strength,jd_skill_coverage,jd_text_similarity,promotion_readiness_gap,ramp_urgency,stack_delta_count,week1_unsaid_delta,weekly_capacity_mean
+2026-12-07,E1001,,0,0.25,3.0,0.6667,0.5332,0.3333,0.2308,3,0.6667,6.0
+2026-12-07,E2001,0.8,2,0.0,,0.6923,0.6279,0.3077,0.3077,4,0.0,5.3846
+2026-12-07,E3001,,1,0.0,,0.1429,0.0585,0.8571,0.5833,5,0.0,5.6538

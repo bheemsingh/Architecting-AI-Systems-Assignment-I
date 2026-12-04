@@ -1,0 +1,104 @@
+﻿python : test_a_request_without_a_role_gets_no_access (test_api.ApiTests) ... ok
+At line:1 char:433
++ ... _build.txt; python -I -m unittest discover -s tests -p "test_*.py" -v ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_a_request_...piTests) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_an_employee_can_read_only_their_own_plan (test_api.ApiTests) ... ok
+test_bad_identifiers_are_rejected (test_api.ApiTests) ... ok
+test_dashboard_is_served (test_api.ApiTests) ... ok
+test_employee_plan_has_no_evidence_sources (test_api.ApiTests) ... ok
+test_employees_list_is_not_open_to_employees (test_api.ApiTests) ... ok
+test_health_and_roles (test_api.ApiTests) ... ok
+test_malformed_json_is_rejected_for_hr (test_api.ApiTests) ... ok
+test_manager_sees_events_hr_sees_monitoring (test_api.ApiTests) ... ok
+test_protected_calls_are_audit_logged_without_content (test_api.ApiTests) ... ok
+test_quality_is_hr_only (test_api.ApiTests) ... ok
+test_real_socket_round_trip (test_api.ApiTests) ... ok
+test_unknown_employee_and_bad_event_id (test_api.ApiTests) ... ok
+test_unknown_role_is_refused (test_api.ApiTests) ... ok
+test_writes_are_forbidden_for_non_hr_roles (test_api.ApiTests) ... ok
+test_employee_view_has_no_evidence_sources (test_pipeline.AccessTests) ... ok
+test_hr_committee_sees_all_sources_and_flags (test_pipeline.AccessTests) ... ok
+test_manager_sees_360_but_not_interview_evidence (test_pipeline.AccessTests) ... ok
+test_sme_view_is_pseudonymous_and_has_no_gaps (test_pipeline.AccessTests) ... ok
+test_unknown_role_is_refused (test_pipeline.AccessTests) ... ok
+test_batch_completes_after_injected_transient_failures (test_pipeline.EndToEndTests) ... ok
+test_crunch_recalculation_keeps_prerequisites_and_records_diff (test_pipeline.EndToEndTests) ... ok
+test_event_listener_applies_valid_and_rejects_malformed (test_pipeline.EndToEndTests) ... ok
+test_every_case_has_a_before_and_after_comparison (test_pipeline.EndToEndTests) ... ok
+test_plans_are_draft_and_prerequisites_hold (test_pipeline.EndToEndTests) ... ok
+test_poc_stack_not_mentioned_in_documents_is_flagged (test_pipeline.EndToEndTests) ... ok
+test_profile_reports_missing_fields_and_pii_counts (test_pipeline.EndToEndTests) ... ok
+test_purge_is_dry_run_by_default (test_pipeline.EndToEndTests) ... ok
+test_rollback_restores_earlier_version (test_pipeline.EndToEndTests) ... ok
+test_leave_changes_capacity_not_fit (test_pipeline.FairnessAndSkewTests) ... ok
+test_same_function_gives_same_features_for_repeated_calls (test_pipeline.FairnessAndSkewTests) ... ok
+test_appraisal_of_current_year_is_not_used (test_pipeline.LeakageTests) ... ok
+test_feature_whitelist_blocks_outcome_features (test_pipeline.LeakageTests) ... ok
+test_features_ignore_records_after_as_of (test_pipeline.LeakageTests) ... ok
+test_future_dated_note_is_excluded_by_gate (test_pipeline.LeakageTests) ... ok
+test_completed_prerequisite_is_not_added (test_pipeline.PlanningTests) ... ok
+test_prerequisites_are_added_when_not_completed (test_pipeline.PlanningTests) ... ok
+test_psi_detects_shift_and_ignores_identical_samples (test_pipeline.PlanningTests) ... ok
+test_unknown_skill_falls_back_to_vector_retrieval (test_pipeline.PlanningTests) ... ok
+test_catalog_cycle_and_dangling_prerequisite_are_errors (test_pipeline.QualityGateTests) ... ok
+test_inverted_leave_dates_are_quarantined (test_pipeline.QualityGateTests) ... ok
+test_malformed_record_is_quarantined_with_all_reasons (test_pipeline.QualityGateTests) ... ok
+test_pii_is_masked_and_record_passes (test_pipeline.QualityGateTests) ... ok
+test_secret_in_document_is_masked (test_pipeline.QualityGateTests) ... ok
+test_outdated_rubric_is_reported (test_pipeline.RubricAndRetentionTests) ... ok
+test_retention_lists_then_removes_only_expired_folders (test_pipeline.RubricAndRetentionTests) ... ok
+test_events_left_the_audit_trail_and_event_features_are_consistent (test_review_fixes.BatchOutputTests) ... ok
+test_every_module_carries_the_rubric_and_a_pending_signoff (test_review_fixes.BatchOutputTests) ... ok
+test_fairness_parity_was_checked_and_holds (test_review_fixes.BatchOutputTests) ... ok
+test_leakage_candidates_do_not_shape_the_promotion_plan (test_review_fixes.BatchOutputTests) ... ok
+test_lineage_and_input_hash_are_recorded_for_every_plan (test_review_fixes.BatchOutputTests) ... ok
+test_no_data_about_the_quarantined_employee_reaches_silver (test_review_fixes.BatchOutputTests) ... ok
+test_no_raw_personal_data_exists_outside_the_bronze_layer (test_review_fixes.BatchOutputTests) ... ok
+test_offline_snapshot_and_online_rows_agree_after_the_run (test_review_fixes.BatchOutputTests) ... ok
+test_recurring_slippage_is_detected (test_review_fixes.BatchOutputTests) ... ok
+test_the_contradictory_profile_is_held_with_every_reason_and_routed (test_review_fixes.BatchOutputTests) ... ok
+test_a_held_plan_stays_held_after_a_schedule_change (test_review_fixes.EventEngineTests) ... ok
+test_a_plan_with_no_modules_does_not_crash_the_engine (test_review_fixes.EventEngineTests) ... ok
+test_an_approved_plan_goes_back_to_pending_after_a_schedule_change (test_review_fixes.EventEngineTests) ... ok
+test_batch_rerun_does_not_undo_an_event_driven_timeline (test_review_fixes.EventEngineTests) ... ok
+test_batch_with_a_later_as_of_date_includes_the_stored_events (test_review_fixes.EventEngineTests) ... ok
+test_capacity_features_follow_the_event_in_the_plan_and_the_online_row (test_review_fixes.EventEngineTests) ... ok
+test_deadline_shift_for_an_unknown_brief_is_rejected (test_review_fixes.EventEngineTests) ... ok
+test_failure_while_persisting_rolls_everything_back (test_review_fixes.EventEngineTests) ... ok
+test_infeasible_horizon_is_rejected_and_nothing_is_stored (test_review_fixes.EventEngineTests) ... ok
+test_listener_keeps_going_after_a_bad_event_file_and_keeps_replayed_files (test_review_fixes.EventEngineTests) ... ok
+test_one_employees_failure_does_not_stop_the_other_plans (test_review_fixes.EventEngineTests) ... ok
+test_plan_input_hash_is_the_same_for_the_same_inputs (test_review_fixes.EventEngineTests) ... ok
+test_prerequisite_violation_is_caught_before_anything_is_written (test_review_fixes.EventEngineTests) ... ok
+test_replaying_an_event_is_a_no_op (test_review_fixes.EventEngineTests) ... ok
+test_capacity_features_come_from_one_helper (test_review_fixes.FeatureFixTests) ... ok
+test_fairness_check_passes_for_leave_and_detects_a_violation (test_review_fixes.FeatureFixTests) ... ok
+test_rules_version_ignores_the_run_dates (test_review_fixes.FeatureFixTests) ... ok
+test_skew_comparison_treats_equal_values_from_different_stores_as_equal (test_review_fixes.FeatureFixTests) ... ok
+test_unmapped_interview_labels_do_not_change_interview_strength (test_review_fixes.FeatureFixTests) ... ok
+test_every_module_has_rubric_criteria_that_sum_to_100 (test_review_fixes.PlannerFixTests) ... ok
+test_merge_events_counts_the_same_event_once (test_review_fixes.PlannerFixTests) ... ok
+test_modules_that_do_not_fit_raise_a_typed_error (test_review_fixes.PlannerFixTests) ... ok
+test_plan_with_no_modules_meets_its_deadline (test_review_fixes.PlannerFixTests) ... ok
+test_aadhaar_and_pan_still_quarantine (test_review_fixes.QualityFixTests) ... ok
+test_document_header_parsing_and_dates (test_review_fixes.QualityFixTests) ... ok
+test_invalid_appraisal_quarantines_the_profile (test_review_fixes.QualityFixTests) ... ok
+test_invalid_track_and_not_yet_effective_jd_are_quarantined (test_review_fixes.QualityFixTests) ... ok
+test_missing_or_invalid_event_time_is_quarantined_everywhere (test_review_fixes.QualityFixTests) ... ok
+test_other_secret_styles_are_masked (test_review_fixes.QualityFixTests) ... ok
+test_outcome_dated_after_as_of_and_current_year_appraisal_are_excluded (test_review_fixes.QualityFixTests) ... ok
+test_pan_in_nested_text_quarantines_the_profile (test_review_fixes.QualityFixTests) ... ok
+test_phone_in_nested_free_text_is_masked_and_flagged (test_review_fixes.QualityFixTests) ... ok
+test_phone_with_country_code_is_not_read_as_an_aadhaar_number (test_review_fixes.QualityFixTests) ... ok
+test_poc_deadline_in_the_past_is_quarantined (test_review_fixes.QualityFixTests) ... ok
+test_quarantine_reasons_are_routed_to_an_owner_with_an_action (test_review_fixes.QualityFixTests) ... ok
+test_rubric_content_is_validated_in_the_catalog (test_review_fixes.QualityFixTests) ... ok
+test_unknown_event_type_in_the_feed_is_quarantined (test_review_fixes.QualityFixTests) ... ok
+
+----------------------------------------------------------------------
+Ran 93 tests in 9.335s
+
+OK

@@ -1,0 +1,94 @@
+{
+  "features": [
+    {
+      "formula": "|required ∩ skills| / |required|",
+      "group": "fitment",
+      "leakage": "skills as of event_time <= as_of",
+      "name": "jd_skill_coverage",
+      "skew": "single function, shared by offline and online",
+      "sources": "profiles.skills, jd_catalog(target).required_skills"
+    },
+    {
+      "formula": "cosine(TF-IDF(skills), TF-IDF(JD role + required skills))",
+      "group": "fitment",
+      "leakage": "no outcome data",
+      "name": "jd_text_similarity",
+      "skew": "same vectoriser settings in both paths",
+      "sources": "profiles.skills, jd_catalog(target)"
+    },
+    {
+      "formula": "mean(rating) over mapped competencies; None if no reviews",
+      "group": "fitment",
+      "leakage": "reviews with event_time <= as_of only",
+      "name": "interview_strength",
+      "skew": "shared",
+      "sources": "interviews (as_of filtered)"
+    },
+    {
+      "formula": "mean(max(0, weak - rating) / (weak - min_rating))",
+      "group": "gap",
+      "leakage": "reviews with event_time <= as_of only",
+      "name": "improvement_severity",
+      "skew": "shared",
+      "sources": "interviews (as_of filtered)"
+    },
+    {
+      "formula": "count(not_in_jd) / count(all responsibilities)",
+      "group": "gap",
+      "leakage": "notes with event_time <= as_of only",
+      "name": "week1_unsaid_delta",
+      "skew": "shared",
+      "sources": "week1 reconciliation"
+    },
+    {
+      "formula": "|target required - skills| / |target required|",
+      "group": "gap",
+      "leakage": "no outcome data",
+      "name": "promotion_readiness_gap",
+      "skew": "shared",
+      "sources": "profiles.skills, target JD"
+    },
+    {
+      "formula": "mean(rating) / rating_max",
+      "group": "gap",
+      "leakage": "prior-year appraisals only (year < as_of year)",
+      "name": "appraisal_score_norm",
+      "skew": "shared",
+      "sources": "profiles.appraisal_ratings"
+    },
+    {
+      "formula": "|target stack - skills|",
+      "group": "stack",
+      "leakage": "brief with event_time <= as_of",
+      "name": "stack_delta_count",
+      "skew": "shared",
+      "sources": "poc briefs, target JD, profiles.skills"
+    },
+    {
+      "formula": "min(1, stack_delta_count / max(1, weeks_to_deadline))",
+      "group": "stack",
+      "leakage": "deadline as known at as_of",
+      "name": "ramp_urgency",
+      "skew": "shared",
+      "sources": "stack_delta_count, poc deadline"
+    },
+    {
+      "formula": "mean(capacity_w) over 13 weeks from the plan start",
+      "group": "capacity",
+      "leakage": "events with event_time <= as_of",
+      "name": "weekly_capacity_mean",
+      "skew": "one helper (capacity_features) shared by batch, listener and online row",
+      "sources": "schedule events (as_of filtered), base hours, plan start"
+    },
+    {
+      "formula": "count(weeks with capacity < base) in the same 13 weeks",
+      "group": "capacity",
+      "leakage": "events with event_time <= as_of",
+      "name": "high_load_weeks",
+      "skew": "one helper (capacity_features) shared by batch, listener and online row",
+      "sources": "schedule events (as_of filtered), plan start"
+    }
+  ],
+  "registry_sha256": "f3161af8af83e3bc5269c7017ba55d9b4568e9e1759120cdf1249b54c06ad9e3",
+  "version": "1.1.0"
+}

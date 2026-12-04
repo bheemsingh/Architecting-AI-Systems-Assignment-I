@@ -1,0 +1,11 @@
+{
+  "event_id": "EVT-0004",
+  "employee_id": "E2001",
+  "event_type": "travel",
+  "start_date": "2027-01-04",
+  "end_date": "2027-01-08",
+  "learning_hours_per_week": 2,
+  "event_time": "2026-12-10",
+  "source": "travel-desk",
+  "note": "Client travel week: learning drops to 2 h/week"
+}

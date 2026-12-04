@@ -1,0 +1,77 @@
+{
+  "as_of": "2026-12-07",
+  "plan_start": "2026-12-07",
+  "plan_horizon_weeks": 52,
+  "base_learning_hours_per_week": 6,
+  "current_rubric_version": "2026.3",
+  "valid_tracks": ["NEW_HIRE", "PROMOTION", "ASSIGNMENT_POC"],
+  "retention_days_quarantine": 30,
+  "rating_scale": [1, 5],
+  "competency_weak_below": 3,
+  "rating_conflict_gap": 3,
+  "pass_threshold_default": 70,
+  "psi_review_threshold": 0.2,
+  "slip_alert_weeks": 2,
+  "retry": {"max_attempts": 3, "backoff_seconds": 0.2},
+  "pii_patterns": {
+    "PAN": "\\b[A-Z]{5}[0-9]{4}[A-Z]\\b",
+    "AADHAAR": "\\b[0-9]{4}\\s?[0-9]{4}\\s?[0-9]{4}\\b",
+    "PHONE_IN": "(?<![0-9])(?:\\+91[\\s-]?|0)?[6-9][0-9]{4}[\\s-]?[0-9]{5}(?![0-9])",
+    "EMAIL": "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}",
+    "SECRET": "(?i)\\b(?:password|passwd|pwd|secret|token|api[_-]?key)\\s*[=:]\\s*\\S+"
+  },
+  "sensitive_identifiers_quarantine": ["PAN", "AADHAAR"],
+  "masked_types": ["PHONE_IN", "EMAIL", "SECRET"],
+  "skill_dictionary": {
+    "python": ["python"],
+    "sql": ["sql"],
+    "git": ["git"],
+    "rest-apis": ["rest apis", "rest api", "rest"],
+    "unit-testing": ["unit tests", "unit test", "pytest", "unit-testing"],
+    "docker": ["docker", "containerisation", "containerization", "containerise"],
+    "kubernetes": ["kubernetes", "k8s", "aks"],
+    "cloud": ["cloud"],
+    "azure": ["azure"],
+    "terraform": ["terraform"],
+    "kafka": ["kafka"],
+    "jenkins": ["jenkins"],
+    "ci-cd": ["ci/cd", "ci-cd", "ci cd"],
+    "control-m": ["control-m"],
+    "on-call": ["on-call", "on call", "on call rotation"],
+    "system-design": ["system design"],
+    "mentoring": ["mentoring", "mentor"],
+    "technical-leadership": ["technical leadership", "lead design reviews"],
+    "java": ["java"],
+    "spring-boot": ["spring boot", "spring"],
+    "oracle": ["oracle"],
+    "postgresql": ["postgresql", "postgres"],
+    "agile": ["agile"],
+    "incident-management": ["incident"],
+    "code-review": ["code review"],
+    "batch": ["batch"],
+    "poc-delivery": ["poc"]
+  },
+  "skill_implications": {
+    "jenkins": ["ci-cd"]
+  },
+  "unsaid_responsibility_map": {
+    "control-m": ["control-m", "batch chain", "nightly batch"],
+    "on-call": ["on-call", "on call", "rotation"],
+    "jenkins": ["jenkins pipeline", "release branch"]
+  },
+  "role_access": {
+    "employee": ["profile_summary", "own_plan", "own_schedule"],
+    "manager": ["profile_summary", "own_plan", "team_schedule", "feedback_scores", "week1_notes"],
+    "hr_committee": ["profile_summary", "feedback_scores", "confidential_notes", "appraisals"],
+    "ld_partner": ["own_plan", "catalog", "profile_summary"],
+    "sme_assessor": ["catalog", "evaluation_criteria"]
+  },
+  "field_classification": {
+    "resume_text": "restricted",
+    "interview_feedback": "restricted",
+    "appraisals": "restricted",
+    "feedback_360": "restricted",
+    "calendar_details": "restricted",
+    "confidential_notes": "highly_restricted"
+  }
+}

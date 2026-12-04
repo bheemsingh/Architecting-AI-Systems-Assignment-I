@@ -1,0 +1,42 @@
+[
+  {
+    "confidential": false,
+    "date": "2026-12-03",
+    "doc_id": "KT-0231",
+    "doc_type": "KT",
+    "employee_id": "E1001",
+    "skills": [
+      "batch",
+      "control-m",
+      "jenkins"
+    ],
+    "source_file": "adhoc/kt_handover_E1001.txt"
+  },
+  {
+    "confidential": true,
+    "date": "2026-11-28",
+    "doc_id": "MN-1177",
+    "doc_type": "meeting",
+    "employee_id": "E2001",
+    "skills": [
+      "mentoring",
+      "system-design"
+    ],
+    "source_file": "adhoc/meeting_notes_E2001.txt"
+  },
+  {
+    "confidential": false,
+    "date": "2026-12-01",
+    "doc_id": "TR-0455",
+    "doc_type": "transcript",
+    "employee_id": "E3001",
+    "skills": [
+      "java",
+      "kafka",
+      "kubernetes",
+      "poc-delivery",
+      "terraform"
+    ],
+    "source_file": "adhoc/poc_kickoff_transcript.txt"
+  }
+]

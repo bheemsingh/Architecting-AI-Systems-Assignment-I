@@ -1,0 +1,72 @@
+{
+  "dataset_version": "bf71eb319362ea91cbbf67c2c5ce574c66fecbf474dd6ef913daca47f6642eb6",
+  "files": [
+    {
+      "bytes": 363,
+      "landed_at": "2026-12-04T19:06:27",
+      "path": "adhoc/kt_handover_E1001.txt",
+      "sha256": "fafde57b29f4cb57e682a1c7d970de56c33ab83f04069007bebf6e7fa0f01874"
+    },
+    {
+      "bytes": 262,
+      "landed_at": "2026-12-04T19:06:27",
+      "path": "adhoc/meeting_notes_E2001.txt",
+      "sha256": "ef3e6d36bde6ab52e71459e2d2f3cffbc44a4b6010cdc9c8a6f1f27731323928"
+    },
+    {
+      "bytes": 278,
+      "landed_at": "2026-12-04T19:06:27",
+      "path": "adhoc/poc_kickoff_transcript.txt",
+      "sha256": "c5d19a21e98b2b08dae0e372ecdf3be05a3362d81c2f0e85020cb442e1a4772e"
+    },
+    {
+      "bytes": 1368,
+      "landed_at": "2026-12-04T19:06:27",
+      "path": "catalog/jd_catalog.json",
+      "sha256": "93e76c20d38402ae15b400717f5cec289313304adfec740e3f818d544cb8228f"
+    },
+    {
+      "bytes": 16797,
+      "landed_at": "2026-12-04T19:06:27",
+      "path": "catalog/learning_catalog.json",
+      "sha256": "145f01525add02f855ef620381a7fa996f246ad21a5f3bc4daa0db0c4f975ff6"
+    },
+    {
+      "bytes": 1175,
+      "landed_at": "2026-12-04T19:06:27",
+      "path": "hr/interview_feedback.json",
+      "sha256": "42aa619337c946023d845dd34476f399039c2562633f88dd6f1ee9fa4fe64fde"
+    },
+    {
+      "bytes": 3492,
+      "landed_at": "2026-12-04T19:06:27",
+      "path": "hr/profiles.json",
+      "sha256": "4ab93855783cff217225f1f7431477ea3cb3fb6d8774822bbc8a0580bb20474c"
+    },
+    {
+      "bytes": 858,
+      "landed_at": "2026-12-04T19:06:27",
+      "path": "hr/week1_notes.json",
+      "sha256": "030a4d7a4ed8c635435ddb85fbefa86480354d316790c71276c99d8989b669c4"
+    },
+    {
+      "bytes": 149,
+      "landed_at": "2026-12-04T19:06:27",
+      "path": "hrms/plan_progress.csv",
+      "sha256": "cb243c6f1e33a9cb77a8d15711bd0001df29c3aec5923b7be4240da3291b926e"
+    },
+    {
+      "bytes": 288,
+      "landed_at": "2026-12-04T19:06:27",
+      "path": "hrms/schedule_events.csv",
+      "sha256": "bbc0bdd7a0cfa1a97e9841b798d5eeb13953f7c30eb71d1aa50b2792300fa5ee"
+    },
+    {
+      "bytes": 400,
+      "landed_at": "2026-12-04T19:06:27",
+      "path": "poc/poc_briefs.json",
+      "sha256": "de87795697de4ef29f1004d769ae68172e4808d13a58527465c0754d6b57f278"
+    }
+  ],
+  "run_id": "RUN-2026-12-07-BASE"
+}

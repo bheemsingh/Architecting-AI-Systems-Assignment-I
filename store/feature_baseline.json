@@ -1,0 +1,53 @@
+{
+  "appraisal_score_norm": [
+    0.8
+  ],
+  "high_load_weeks": [
+    0,
+    2,
+    1
+  ],
+  "improvement_severity": [
+    0.25,
+    0.0,
+    0.0
+  ],
+  "interview_strength": [
+    3.0
+  ],
+  "jd_skill_coverage": [
+    0.6667,
+    0.6923,
+    0.1429
+  ],
+  "jd_text_similarity": [
+    0.5332,
+    0.6279,
+    0.0585
+  ],
+  "promotion_readiness_gap": [
+    0.3333,
+    0.3077,
+    0.8571
+  ],
+  "ramp_urgency": [
+    0.2308,
+    0.3077,
+    0.5833
+  ],
+  "stack_delta_count": [
+    3,
+    4,
+    5
+  ],
+  "week1_unsaid_delta": [
+    0.6667,
+    0.0,
+    0.0
+  ],
+  "weekly_capacity_mean": [
+    6.0,
+    5.3846,
+    5.6538
+  ]
+}

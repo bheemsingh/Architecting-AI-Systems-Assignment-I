@@ -1,0 +1,26 @@
+[
+  {
+    "already_has_skill": false,
+    "employee_id": "E1001",
+    "event_time": "2026-12-04",
+    "jd_status": "not_in_jd",
+    "responsibility": "control-m",
+    "source": "week1_notes[0]"
+  },
+  {
+    "already_has_skill": false,
+    "employee_id": "E1001",
+    "event_time": "2026-12-04",
+    "jd_status": "not_in_jd",
+    "responsibility": "on-call",
+    "source": "week1_notes[1]"
+  },
+  {
+    "already_has_skill": true,
+    "employee_id": "E1001",
+    "event_time": "2026-12-05",
+    "jd_status": "in_jd",
+    "responsibility": "jenkins",
+    "source": "week1_notes[2]"
+  }
+]

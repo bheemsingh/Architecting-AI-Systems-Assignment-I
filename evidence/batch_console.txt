@@ -1,0 +1,160 @@
+﻿{
+  "run_id": "RUN-2026-12-07-BASE",
+  "as_of": "2026-12-07",
+  "status": "completed",
+  "stages_completed": [
+    "ingest",
+    "load_bronze",
+    "quality",
+    "silver",
+    "features",
+    "plans",
+    "gold",
+    "monitor"
+  ],
+  "dataset_version": "bf71eb319362ea91cbbf67c2c5ce574c66fecbf474dd6ef913daca47f6642eb6",
+  "catalog_version": "e7158cd4d8311f0d2d8e67bbee6a00ba93efb73005ce9b97b355c5746ee2a826",
+  "rules_version": "5f4c7489dccb664f4d320fa45f0ee76a7be65ff3a3c501a5dbbafc241ede2a98",
+  "data_profile": {
+    "profiles": {
+      "rows": 4,
+      "missing": {
+        "employee_id": 0,
+        "track": 0,
+        "target_jd_id": 0,
+        "jd_version": 1
+      },
+      "distinct_employees": 4,
+      "pii_in_text": {
+        "PHONE_IN": 2,
+        "EMAIL": 2,
+        "PAN": 1,
+        "AADHAAR": 1
+      },
+      "pii_in_nested_text": {
+        "PHONE_IN": 1
+      }
+    },
+    "interviews": {
+      "rows": 6,
+      "missing": {
+        "employee_id": 0,
+        "competency": 0,
+        "rating": 0
+      },
+      "rating_range": [
+        1,
+        5
+      ],
+      "event_time": {
+        "min": "2026-11-20",
+        "max": "2026-11-21"
+      }
+    },
+    "week1_notes": {
+      "rows": 4,
+      "missing": {
+        "employee_id": 0,
+        "note": 0
+      },
+      "event_time": {
+        "min": "2026-12-04",
+        "max": "2027-03-01"
+      },
+      "pii_in_text": {}
+    },
+    "poc_briefs": {
+      "rows": 1,
+      "missing": {
+        "brief_id": 0,
+        "deadline": 0,
+        "required_stack": 0
+      },
+      "deadline": {
+        "min": "2027-02-05",
+        "max": "2027-02-05"
+      }
+    },
+    "schedule_events": {
+      "rows": 3,
+      "missing": {
+        "employee_id": 0,
+        "event_type": 0,
+        "start_date": 0,
+        "end_date": 0
+      },
+      "event_types": [
+        "approved_leave",
+        "release_crunch"
+      ]
+    },
+    "adhoc_documents": {
+      "rows": 3,
+      "pii_in_text": {
+        "SECRET": 1
+      },
+      "confidential": 1
+    },
+    "jd_catalog": {
+      "rows": 4,
+      "statuses": [
+        "active",
+        "retired"
+      ]
+    },
+    "learning_catalog": {
+      "rows": 18,
+      "rubric_version": "2026.3"
+    }
+  },
+  "quality": {
+    "pass_flagged": 3,
+    "pass": 13,
+    "quarantine": 4,
+    "excluded_as_of": 1
+  },
+  "quarantined": [
+    {
+      "kind": "profile",
+      "record_id": "E4001",
+      "reasons": [
+        "missing_mandatory:jd_version",
+        "jd_retired:JD-SWE-v1",
+        "sensitive_identifier:PAN",
+        "sensitive_identifier:AADHAAR",
+        "contradictory_feedback:python"
+      ]
+    },
+    {
+      "kind": "interview",
+      "record_id": "E4001:python:Panel A",
+      "reasons": [
+        "orphan_employee:E4001 (profile not accepted)"
+      ]
+    },
+    {
+      "kind": "interview",
+      "record_id": "E4001:python:Panel B",
+      "reasons": [
+        "orphan_employee:E4001 (profile not accepted)"
+      ]
+    },
+    {
+      "kind": "schedule",
+      "record_id": "E4001:approved_leave:2027-01-10",
+      "reasons": [
+        "invalid_date_range:end 2027-01-02 before start 2027-01-10",
+        "unknown_employee:E4001"
+      ]
+    }
+  ],
+  "unmapped_labels": [],
+  "fairness": {
+    "employees_checked": 3,
+    "violations": 0,
+    "check": "fit and gap features recomputed without schedule events"
+  },
+  "offline_snapshot": "lake\\gold\\RUN-2026-12-07-BASE\\features_2026-12-07.csv",
+  "plan_failures": [],
+  "plans_not_superseded": []
+}

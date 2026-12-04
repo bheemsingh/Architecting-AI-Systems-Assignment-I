@@ -1,0 +1,26 @@
+[
+  {
+    "brief_id": "POC-2026-07",
+    "deadline": "2027-02-05",
+    "employee_id": "E3001",
+    "event_time": "2026-12-01",
+    "required_stack": [
+      "azure",
+      "kubernetes",
+      "terraform",
+      "kafka",
+      "docker"
+    ],
+    "source_doc": "adhoc/poc_kickoff_transcript.txt",
+    "stack_confirmed_by_documents": [
+      "kubernetes",
+      "terraform",
+      "kafka"
+    ],
+    "stack_unconfirmed": [
+      "azure",
+      "docker"
+    ],
+    "target_jd_id": "JD-PLAT-DEV-v1"
+  }
+]

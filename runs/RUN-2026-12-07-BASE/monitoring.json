@@ -1,0 +1,107 @@
+{
+  "features": {
+    "appraisal_score_norm": {
+      "n": 1,
+      "status": "insufficient_sample"
+    },
+    "high_load_weeks": {
+      "n": 3,
+      "status": "insufficient_sample"
+    },
+    "improvement_severity": {
+      "n": 3,
+      "status": "insufficient_sample"
+    },
+    "interview_strength": {
+      "n": 1,
+      "status": "insufficient_sample"
+    },
+    "jd_skill_coverage": {
+      "n": 3,
+      "status": "insufficient_sample"
+    },
+    "jd_text_similarity": {
+      "n": 3,
+      "status": "insufficient_sample"
+    },
+    "promotion_readiness_gap": {
+      "n": 3,
+      "status": "insufficient_sample"
+    },
+    "ramp_urgency": {
+      "n": 3,
+      "status": "insufficient_sample"
+    },
+    "stack_delta_count": {
+      "n": 3,
+      "status": "insufficient_sample"
+    },
+    "week1_unsaid_delta": {
+      "n": 3,
+      "status": "insufficient_sample"
+    },
+    "weekly_capacity_mean": {
+      "n": 3,
+      "status": "insufficient_sample"
+    }
+  },
+  "run_id": "RUN-2026-12-07-BASE",
+  "slippage": [
+    {
+      "actual_end": "2027-01-10",
+      "alert": true,
+      "employee_id": "E3001",
+      "module_id": "L05",
+      "planned_end": "2026-12-18",
+      "slip_weeks": 3.29
+    },
+    {
+      "actual_end": "2027-01-15",
+      "alert": true,
+      "employee_id": "E2001",
+      "module_id": "L10",
+      "planned_end": "2026-12-18",
+      "slip_weeks": 4.0
+    },
+    {
+      "actual_end": "2027-02-05",
+      "alert": true,
+      "employee_id": "E2001",
+      "module_id": "L04",
+      "planned_end": "2027-01-15",
+      "slip_weeks": 3.0
+    }
+  ],
+  "triggers": [
+    {
+      "action": "re-run schedule recalculation and notify the manager",
+      "employee_id": "E3001",
+      "module_id": "L05",
+      "slip_weeks": 3.29,
+      "type": "schedule_slippage"
+    },
+    {
+      "action": "re-run schedule recalculation and notify the manager",
+      "employee_id": "E2001",
+      "module_id": "L10",
+      "slip_weeks": 4.0,
+      "type": "schedule_slippage"
+    },
+    {
+      "action": "re-run schedule recalculation and notify the manager",
+      "employee_id": "E2001",
+      "module_id": "L04",
+      "slip_weeks": 3.0,
+      "type": "schedule_slippage"
+    },
+    {
+      "action": "review the plan scope and the person's workload with the manager",
+      "employee_id": "E2001",
+      "modules": [
+        "L04",
+        "L10"
+      ],
+      "type": "recurring_slippage"
+    }
+  ]
+}

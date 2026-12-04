@@ -1,0 +1,253 @@
+{
+  "E1001": {
+    "appraisal_ratings": [],
+    "current_role": "Software Engineer (joining)",
+    "development_evidence": {},
+    "employee_id": "E1001",
+    "flags": [
+      "pii_masked:PHONE_IN(1)",
+      "pii_masked:EMAIL(1)",
+      "schedule_feed_missing:fallback_base_capacity"
+    ],
+    "jd_version": "3.0",
+    "projects": [],
+    "skill_provenance": {
+      "ci-cd": [
+        {
+          "matched": "declared",
+          "source": "hr_profile"
+        }
+      ],
+      "git": [
+        {
+          "matched": "git",
+          "source": "resume_text"
+        }
+      ],
+      "jenkins": [
+        {
+          "matched": "jenkins",
+          "source": "resume_text"
+        }
+      ],
+      "python": [
+        {
+          "matched": "python",
+          "source": "resume_text"
+        }
+      ],
+      "rest-apis": [
+        {
+          "matched": "rest apis",
+          "source": "resume_text"
+        }
+      ],
+      "sql": [
+        {
+          "matched": "sql",
+          "source": "resume_text"
+        }
+      ],
+      "unit-testing": [
+        {
+          "matched": "unit tests",
+          "source": "resume_text"
+        }
+      ]
+    },
+    "skills": [
+      "ci-cd",
+      "git",
+      "jenkins",
+      "python",
+      "rest-apis",
+      "sql",
+      "unit-testing"
+    ],
+    "target_jd_id": "JD-SWE-v3",
+    "track": "NEW_HIRE"
+  },
+  "E2001": {
+    "appraisal_ratings": [
+      {
+        "rating": 4,
+        "year": 2024
+      },
+      {
+        "rating": 4,
+        "year": 2025
+      }
+    ],
+    "current_role": "Software Engineer",
+    "development_evidence": {
+      "mentoring": [
+        {
+          "matched": "mentor",
+          "source": "appraisal:2025"
+        },
+        {
+          "matched": "mentoring",
+          "source": "360:Peer"
+        }
+      ],
+      "system-design": [
+        {
+          "matched": "system design",
+          "source": "360:Manager"
+        }
+      ],
+      "technical-leadership": [
+        {
+          "matched": "lead design reviews",
+          "source": "appraisal:2025"
+        }
+      ]
+    },
+    "employee_id": "E2001",
+    "flags": [
+      "appraisals_excluded_current_year:1",
+      "pii_masked:PHONE_IN(1)",
+      "feedback_360_excluded_as_of:1"
+    ],
+    "jd_version": "2.0",
+    "projects": [
+      {
+        "name": "Payments reconciliation v2",
+        "outcome": "delivered on time"
+      }
+    ],
+    "skill_provenance": {
+      "agile": [
+        {
+          "matched": "declared",
+          "source": "hr_profile"
+        }
+      ],
+      "ci-cd": [
+        {
+          "matched": "declared",
+          "source": "hr_profile"
+        }
+      ],
+      "cloud": [
+        {
+          "matched": "declared",
+          "source": "hr_profile"
+        }
+      ],
+      "docker": [
+        {
+          "matched": "declared",
+          "source": "hr_profile"
+        }
+      ],
+      "git": [
+        {
+          "matched": "declared",
+          "source": "hr_profile"
+        }
+      ],
+      "python": [
+        {
+          "matched": "declared",
+          "source": "hr_profile"
+        }
+      ],
+      "rest-apis": [
+        {
+          "matched": "declared",
+          "source": "hr_profile"
+        }
+      ],
+      "sql": [
+        {
+          "matched": "declared",
+          "source": "hr_profile"
+        }
+      ],
+      "unit-testing": [
+        {
+          "matched": "declared",
+          "source": "hr_profile"
+        }
+      ]
+    },
+    "skills": [
+      "agile",
+      "ci-cd",
+      "cloud",
+      "docker",
+      "git",
+      "python",
+      "rest-apis",
+      "sql",
+      "unit-testing"
+    ],
+    "target_jd_id": "JD-SSWE-v2",
+    "track": "PROMOTION"
+  },
+  "E3001": {
+    "appraisal_ratings": [],
+    "current_role": "Backend Developer",
+    "development_evidence": {},
+    "employee_id": "E3001",
+    "flags": [],
+    "jd_version": "1.0",
+    "projects": [],
+    "skill_provenance": {
+      "ci-cd": [
+        {
+          "matched": "declared",
+          "source": "hr_profile"
+        }
+      ],
+      "git": [
+        {
+          "matched": "declared",
+          "source": "hr_profile"
+        }
+      ],
+      "java": [
+        {
+          "matched": "java",
+          "source": "resume_text"
+        }
+      ],
+      "jenkins": [
+        {
+          "matched": "jenkins",
+          "source": "resume_text"
+        }
+      ],
+      "oracle": [
+        {
+          "matched": "oracle",
+          "source": "resume_text"
+        }
+      ],
+      "spring-boot": [
+        {
+          "matched": "spring",
+          "source": "resume_text"
+        }
+      ],
+      "sql": [
+        {
+          "matched": "declared",
+          "source": "hr_profile"
+        }
+      ]
+    },
+    "skills": [
+      "ci-cd",
+      "git",
+      "java",
+      "jenkins",
+      "oracle",
+      "spring-boot",
+      "sql"
+    ],
+    "target_jd_id": "JD-PLAT-DEV-v1",
+    "track": "ASSIGNMENT_POC"
+  }
+}

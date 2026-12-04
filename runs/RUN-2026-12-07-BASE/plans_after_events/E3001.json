@@ -1,0 +1,312 @@
+﻿{
+  "plan_id": "PLN-E3001-ASSIGNMENT_POC",
+  "version": 2,
+  "status": "DRAFT_PENDING_HUMAN_APPROVAL",
+  "as_of": "2026-12-07",
+  "employee_id": "E3001",
+  "track": "ASSIGNMENT_POC",
+  "total_hours": 60,
+  "plan_end": "2027-03-05",
+  "flags": [
+    "deadline_risk",
+    "poc_stack_unconfirmed:azure,docker",
+    "schedule_change:EVT-0002"
+  ],
+  "gaps": [
+    {
+      "skill": "azure",
+      "sources": [
+        "jd:JD-PLAT-DEV-v1",
+        "poc:POC-2026-07"
+      ]
+    },
+    {
+      "skill": "cloud",
+      "sources": [
+        "jd:JD-PLAT-DEV-v1"
+      ]
+    },
+    {
+      "skill": "docker",
+      "sources": [
+        "jd:JD-PLAT-DEV-v1",
+        "poc:POC-2026-07"
+      ]
+    },
+    {
+      "skill": "kafka",
+      "sources": [
+        "jd:JD-PLAT-DEV-v1",
+        "poc:POC-2026-07"
+      ]
+    },
+    {
+      "skill": "kubernetes",
+      "sources": [
+        "jd:JD-PLAT-DEV-v1",
+        "poc:POC-2026-07"
+      ]
+    },
+    {
+      "skill": "terraform",
+      "sources": [
+        "jd:JD-PLAT-DEV-v1",
+        "poc:POC-2026-07"
+      ]
+    }
+  ],
+  "poc": {
+    "deadline": "2027-02-19",
+    "plan_end": "2027-03-05",
+    "deadline_met": false,
+    "required_hours_per_week": 7.0,
+    "brief_id": "POC-2026-07"
+  },
+  "modules": [
+    {
+      "module_id": "L05",
+      "title": "Cloud foundations (Azure)",
+      "hours": 10,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-18",
+      "evaluation": {
+        "date": "2026-12-18",
+        "type": "hands_on",
+        "deliverable": "Provision a resource group and a VM with the CLI",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ],
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "rubric_score": null,
+        "reviewer_signoff": {
+          "status": "pending",
+          "signed_by": null,
+          "signed_at": null
+        }
+      },
+      "covers_gaps": [
+        "azure",
+        "cloud"
+      ]
+    },
+    {
+      "module_id": "L07",
+      "title": "Infrastructure as code (Terraform)",
+      "hours": 10,
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-01",
+      "evaluation": {
+        "date": "2027-01-01",
+        "type": "hands_on",
+        "deliverable": "Terraform module that creates an AKS cluster",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ],
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "rubric_score": null,
+        "reviewer_signoff": {
+          "status": "pending",
+          "signed_by": null,
+          "signed_at": null
+        }
+      },
+      "covers_gaps": [
+        "terraform"
+      ]
+    },
+    {
+      "module_id": "L08",
+      "title": "Kafka streaming basics",
+      "hours": 10,
+      "start_date": "2026-12-28",
+      "end_date": "2027-01-22",
+      "evaluation": {
+        "date": "2027-01-22",
+        "type": "demo",
+        "deliverable": "Producer and consumer demo with replay",
+        "criteria": [
+          {
+            "name": "Working demonstration",
+            "weight": 40
+          },
+          {
+            "name": "Handling of failures and edge cases",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of the design",
+            "weight": 25
+          },
+          {
+            "name": "Clarity and time keeping",
+            "weight": 15
+          }
+        ],
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "rubric_score": null,
+        "reviewer_signoff": {
+          "status": "pending",
+          "signed_by": null,
+          "signed_at": null
+        }
+      },
+      "covers_gaps": [
+        "kafka"
+      ]
+    },
+    {
+      "module_id": "L01",
+      "title": "Git branching and code review",
+      "hours": 6,
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-29",
+      "evaluation": {
+        "date": "2027-01-29",
+        "type": "hands_on",
+        "deliverable": "Pull request with two reviewed commits",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ],
+        "pass_threshold": 70,
+        "reviewer_role": "Tech Lead",
+        "rubric_score": null,
+        "reviewer_signoff": {
+          "status": "pending",
+          "signed_by": null,
+          "signed_at": null
+        }
+      },
+      "covers_gaps": []
+    },
+    {
+      "module_id": "L03",
+      "title": "Docker fundamentals",
+      "hours": 10,
+      "start_date": "2027-02-01",
+      "end_date": "2027-02-12",
+      "evaluation": {
+        "date": "2027-02-12",
+        "type": "hands_on",
+        "deliverable": "Containerise a service and run it locally",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ],
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "rubric_score": null,
+        "reviewer_signoff": {
+          "status": "pending",
+          "signed_by": null,
+          "signed_at": null
+        }
+      },
+      "covers_gaps": [
+        "docker"
+      ]
+    },
+    {
+      "module_id": "L04",
+      "title": "Kubernetes basics",
+      "hours": 14,
+      "start_date": "2027-02-15",
+      "end_date": "2027-03-05",
+      "evaluation": {
+        "date": "2027-03-05",
+        "type": "hands_on",
+        "deliverable": "Deploy a service to a cluster with a rolling update",
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ],
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "rubric_score": null,
+        "reviewer_signoff": {
+          "status": "pending",
+          "signed_by": null,
+          "signed_at": null
+        }
+      },
+      "covers_gaps": [
+        "kubernetes"
+      ]
+    }
+  ]
+}

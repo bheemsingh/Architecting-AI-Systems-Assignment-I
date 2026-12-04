@@ -1,0 +1,34 @@
+[
+  {
+    "competency": "python",
+    "employee_id": "E1001",
+    "event_time": "2026-11-20",
+    "mapped": true,
+    "rating": 5,
+    "reviewer_role": "Hiring Manager"
+  },
+  {
+    "competency": "docker",
+    "employee_id": "E1001",
+    "event_time": "2026-11-20",
+    "mapped": true,
+    "rating": 2,
+    "reviewer_role": "Panel"
+  },
+  {
+    "competency": "cloud",
+    "employee_id": "E1001",
+    "event_time": "2026-11-20",
+    "mapped": true,
+    "rating": 2,
+    "reviewer_role": "Panel"
+  },
+  {
+    "competency": "system-design",
+    "employee_id": "E1001",
+    "event_time": "2026-11-20",
+    "mapped": true,
+    "rating": 3,
+    "reviewer_role": "Panel"
+  }
+]

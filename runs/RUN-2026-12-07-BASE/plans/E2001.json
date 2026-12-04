@@ -1,0 +1,212 @@
+{
+  "approved_by": null,
+  "as_of": "2026-12-07",
+  "employee_id": "E2001",
+  "features": {
+    "appraisal_score_norm": 0.8,
+    "high_load_weeks": 2,
+    "improvement_severity": 0.0,
+    "interview_strength": null,
+    "jd_skill_coverage": 0.6923,
+    "jd_text_similarity": 0.6279,
+    "promotion_readiness_gap": 0.3077,
+    "ramp_urgency": 0.3077,
+    "stack_delta_count": 4,
+    "week1_unsaid_delta": 0.0,
+    "weekly_capacity_mean": 5.3846
+  },
+  "flags": [
+    "appraisals_excluded_current_year:1",
+    "feedback_360_excluded_as_of:1",
+    "pii_masked:PHONE_IN(1)"
+  ],
+  "gaps": [
+    {
+      "skill": "kubernetes",
+      "sources": [
+        "jd:JD-SSWE-v2"
+      ]
+    },
+    {
+      "skill": "mentoring",
+      "sources": [
+        "jd:JD-SSWE-v2",
+        "development:appraisal:2025"
+      ]
+    },
+    {
+      "skill": "system-design",
+      "sources": [
+        "jd:JD-SSWE-v2",
+        "development:360:Manager"
+      ]
+    },
+    {
+      "skill": "technical-leadership",
+      "sources": [
+        "jd:JD-SSWE-v2",
+        "development:appraisal:2025"
+      ]
+    }
+  ],
+  "input_hash": "e7b97c698271dbfc7d37a256990c60e84a0a259133e615da6c504c593b4f52c1",
+  "lineage": {
+    "catalog_version": "e7158cd4d8311f0d2d8e67bbee6a00ba93efb73005ce9b97b355c5746ee2a826",
+    "dataset_version": "bf71eb319362ea91cbbf67c2c5ce574c66fecbf474dd6ef913daca47f6642eb6",
+    "feature_version": "1.1.0",
+    "planner_version": "1.1.0",
+    "rubric_version": "2026.3",
+    "rules_version": "5f4c7489dccb664f4d320fa45f0ee76a7be65ff3a3c501a5dbbafc241ede2a98",
+    "run_id": "RUN-2026-12-07-BASE"
+  },
+  "modules": [
+    {
+      "covers_gaps": [
+        "mentoring",
+        "technical-leadership"
+      ],
+      "end_date": "2026-12-18",
+      "end_week": 1,
+      "evaluation_checkpoint": {
+        "criteria": [
+          {
+            "name": "Problem framing",
+            "weight": 25
+          },
+          {
+            "name": "Quality of the design or plan",
+            "weight": 35
+          },
+          {
+            "name": "Trade-offs and risks discussed",
+            "weight": 25
+          },
+          {
+            "name": "Clarity",
+            "weight": 15
+          }
+        ],
+        "date": "2026-12-18",
+        "deliverable": "Mentoring plan and a log of two review sessions",
+        "pass_threshold": 75,
+        "reviewer_role": "Manager",
+        "reviewer_signoff": {
+          "signed_at": null,
+          "signed_by": null,
+          "status": "pending"
+        },
+        "rubric_score": null,
+        "type": "document_review"
+      },
+      "hours": 8,
+      "module_id": "L10",
+      "order": 1,
+      "prerequisites": [],
+      "start_date": "2026-12-07",
+      "start_week": 0,
+      "title": "Mentoring and technical leadership"
+    },
+    {
+      "covers_gaps": [
+        "kubernetes"
+      ],
+      "end_date": "2027-01-08",
+      "end_week": 4,
+      "evaluation_checkpoint": {
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ],
+        "date": "2027-01-08",
+        "deliverable": "Deploy a service to a cluster with a rolling update",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "reviewer_signoff": {
+          "signed_at": null,
+          "signed_by": null,
+          "status": "pending"
+        },
+        "rubric_score": null,
+        "type": "hands_on"
+      },
+      "hours": 14,
+      "module_id": "L04",
+      "order": 2,
+      "prerequisites": [
+        "L03"
+      ],
+      "start_date": "2026-12-21",
+      "start_week": 2,
+      "title": "Kubernetes basics"
+    },
+    {
+      "covers_gaps": [
+        "system-design"
+      ],
+      "end_date": "2027-01-22",
+      "end_week": 6,
+      "evaluation_checkpoint": {
+        "criteria": [
+          {
+            "name": "Problem framing",
+            "weight": 25
+          },
+          {
+            "name": "Quality of the design or plan",
+            "weight": 35
+          },
+          {
+            "name": "Trade-offs and risks discussed",
+            "weight": 25
+          },
+          {
+            "name": "Clarity",
+            "weight": 15
+          }
+        ],
+        "date": "2027-01-22",
+        "deliverable": "Design document reviewed against the rubric",
+        "pass_threshold": 75,
+        "reviewer_role": "Manager",
+        "reviewer_signoff": {
+          "signed_at": null,
+          "signed_by": null,
+          "status": "pending"
+        },
+        "rubric_score": null,
+        "type": "document_review"
+      },
+      "hours": 12,
+      "module_id": "L09",
+      "order": 3,
+      "prerequisites": [],
+      "start_date": "2027-01-11",
+      "start_week": 5,
+      "title": "System design fundamentals"
+    }
+  ],
+  "plan_end": "2027-01-22",
+  "plan_id": "PLN-E2001-PROMOTION",
+  "planner_notes": [],
+  "planner_version": "1.1.0",
+  "poc": null,
+  "rules_version": "5f4c7489dccb664f4d320fa45f0ee76a7be65ff3a3c501a5dbbafc241ede2a98",
+  "status": "DRAFT_PENDING_HUMAN_APPROVAL",
+  "total_hours": 34,
+  "track": "PROMOTION",
+  "version": 1
+}

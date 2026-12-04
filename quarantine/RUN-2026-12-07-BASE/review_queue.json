@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "kind": "profile",
+      "reasons": [
+        "missing_mandatory:jd_version",
+        "jd_retired:JD-SWE-v1",
+        "sensitive_identifier:PAN",
+        "sensitive_identifier:AADHAAR",
+        "contradictory_feedback:python"
+      ],
+      "record_id": "E4001",
+      "routing": [
+        {
+          "action": "Complete the missing field in the source record and resubmit.",
+          "owner": "HR data steward"
+        },
+        {
+          "action": "Re-target the employee to the current JD version and resubmit.",
+          "owner": "L&D partner"
+        },
+        {
+          "action": "Remove the identifier from the source record and resubmit. It was never copied into silver.",
+          "owner": "HR data steward"
+        },
+        {
+          "action": "Reconcile the conflicting ratings before the plan is issued.",
+          "owner": "Hiring manager"
+        }
+      ],
+      "state": "open"
+    },
+    {
+      "kind": "interview",
+      "reasons": [
+        "orphan_employee:E4001 (profile not accepted)"
+      ],
+      "record_id": "E4001:python:Panel A",
+      "routing": [
+        {
+          "action": "The employee profile was not accepted. Fix the profile first; this record is held with it.",
+          "owner": "HR data steward"
+        }
+      ],
+      "state": "open"
+    },
+    {
+      "kind": "interview",
+      "reasons": [
+        "orphan_employee:E4001 (profile not accepted)"
+      ],
+      "record_id": "E4001:python:Panel B",
+      "routing": [
+        {
+          "action": "The employee profile was not accepted. Fix the profile first; this record is held with it.",
+          "owner": "HR data steward"
+        }
+      ],
+      "state": "open"
+    },
+    {
+      "kind": "schedule",
+      "reasons": [
+        "invalid_date_range:end 2027-01-02 before start 2027-01-10",
+        "unknown_employee:E4001"
+      ],
+      "record_id": "E4001:approved_leave:2027-01-10",
+      "routing": [
+        {
+          "action": "Correct the dates in the HRMS feed.",
+          "owner": "HRMS owner"
+        },
+        {
+          "action": "Check the employee id against the HR system.",
+          "owner": "HR data steward"
+        }
+      ],
+      "state": "open"
+    }
+  ],
+  "run_id": "RUN-2026-12-07-BASE"
+}

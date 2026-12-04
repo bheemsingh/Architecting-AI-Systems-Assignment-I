@@ -1,0 +1,3 @@
+DOC-ID: TR-0455   EMPLOYEE: E3001   TYPE: transcript   DATE: 2026-12-01
+Manager: We need a streaming PoC on AKS with Terraform and Kafka by 5 February. You will move off the Java
+stack for this. Demo to the platform board at the end. Learning time is about six hours a week.

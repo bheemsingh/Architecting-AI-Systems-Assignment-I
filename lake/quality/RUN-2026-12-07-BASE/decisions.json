@@ -1,0 +1,177 @@
+[
+  {
+    "flags": [
+      "pii_masked:PHONE_IN(1)",
+      "pii_masked:EMAIL(1)",
+      "schedule_feed_missing:fallback_base_capacity"
+    ],
+    "kind": "profile",
+    "reasons": [],
+    "record_id": "E1001",
+    "status": "pass_flagged"
+  },
+  {
+    "flags": [
+      "appraisals_excluded_current_year:1",
+      "pii_masked:PHONE_IN(1)",
+      "feedback_360_excluded_as_of:1"
+    ],
+    "kind": "profile",
+    "reasons": [],
+    "record_id": "E2001",
+    "status": "pass_flagged"
+  },
+  {
+    "flags": [],
+    "kind": "profile",
+    "reasons": [],
+    "record_id": "E3001",
+    "status": "pass"
+  },
+  {
+    "flags": [
+      "pii_masked:PHONE_IN(1)",
+      "pii_masked:EMAIL(1)"
+    ],
+    "kind": "profile",
+    "reasons": [
+      "missing_mandatory:jd_version",
+      "jd_retired:JD-SWE-v1",
+      "sensitive_identifier:PAN",
+      "sensitive_identifier:AADHAAR",
+      "contradictory_feedback:python"
+    ],
+    "record_id": "E4001",
+    "status": "quarantine"
+  },
+  {
+    "flags": [],
+    "kind": "interview",
+    "reasons": [],
+    "record_id": "E1001:python:Hiring Manager",
+    "status": "pass"
+  },
+  {
+    "flags": [],
+    "kind": "interview",
+    "reasons": [],
+    "record_id": "E1001:docker:Panel",
+    "status": "pass"
+  },
+  {
+    "flags": [],
+    "kind": "interview",
+    "reasons": [],
+    "record_id": "E1001:cloud:Panel",
+    "status": "pass"
+  },
+  {
+    "flags": [],
+    "kind": "interview",
+    "reasons": [],
+    "record_id": "E1001:system-design:Panel",
+    "status": "pass"
+  },
+  {
+    "flags": [],
+    "kind": "interview",
+    "reasons": [
+      "orphan_employee:E4001 (profile not accepted)"
+    ],
+    "record_id": "E4001:python:Panel A",
+    "status": "quarantine"
+  },
+  {
+    "flags": [],
+    "kind": "interview",
+    "reasons": [
+      "orphan_employee:E4001 (profile not accepted)"
+    ],
+    "record_id": "E4001:python:Panel B",
+    "status": "quarantine"
+  },
+  {
+    "flags": [],
+    "kind": "week1",
+    "reasons": [],
+    "record_id": "E1001:week1:0",
+    "status": "pass"
+  },
+  {
+    "flags": [],
+    "kind": "week1",
+    "reasons": [],
+    "record_id": "E1001:week1:1",
+    "status": "pass"
+  },
+  {
+    "flags": [],
+    "kind": "week1",
+    "reasons": [],
+    "record_id": "E1001:week1:2",
+    "status": "pass"
+  },
+  {
+    "flags": [],
+    "kind": "week1",
+    "reasons": [
+      "event_time 2027-03-01 after as-of"
+    ],
+    "record_id": "E1001:week1:3",
+    "status": "excluded_as_of"
+  },
+  {
+    "flags": [],
+    "kind": "poc_brief",
+    "reasons": [],
+    "record_id": "POC-2026-07",
+    "status": "pass"
+  },
+  {
+    "flags": [],
+    "kind": "schedule",
+    "reasons": [],
+    "record_id": "E2001:release_crunch:2026-12-14",
+    "status": "pass"
+  },
+  {
+    "flags": [],
+    "kind": "schedule",
+    "reasons": [],
+    "record_id": "E3001:approved_leave:2027-01-04",
+    "status": "pass"
+  },
+  {
+    "flags": [],
+    "kind": "schedule",
+    "reasons": [
+      "invalid_date_range:end 2027-01-02 before start 2027-01-10",
+      "unknown_employee:E4001"
+    ],
+    "record_id": "E4001:approved_leave:2027-01-10",
+    "status": "quarantine"
+  },
+  {
+    "flags": [
+      "pii_masked:SECRET(1)"
+    ],
+    "kind": "adhoc_doc",
+    "reasons": [],
+    "record_id": "KT-0231",
+    "status": "pass_flagged"
+  },
+  {
+    "flags": [],
+    "kind": "adhoc_doc",
+    "reasons": [],
+    "record_id": "MN-1177",
+    "status": "pass"
+  },
+  {
+    "flags": [],
+    "kind": "adhoc_doc",
+    "reasons": [],
+    "record_id": "TR-0455",
+    "status": "pass"
+  }
+]

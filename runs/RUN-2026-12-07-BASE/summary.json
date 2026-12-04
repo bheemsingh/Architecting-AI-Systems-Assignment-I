@@ -1,0 +1,236 @@
+{
+  "as_of": "2026-12-07",
+  "catalog_version": "e7158cd4d8311f0d2d8e67bbee6a00ba93efb73005ce9b97b355c5746ee2a826",
+  "data_profile": {
+    "adhoc_documents": {
+      "confidential": 1,
+      "pii_in_text": {
+        "SECRET": 1
+      },
+      "rows": 3
+    },
+    "interviews": {
+      "event_time": {
+        "max": "2026-11-21",
+        "min": "2026-11-20"
+      },
+      "missing": {
+        "competency": 0,
+        "employee_id": 0,
+        "rating": 0
+      },
+      "rating_range": [
+        1,
+        5
+      ],
+      "rows": 6
+    },
+    "jd_catalog": {
+      "rows": 4,
+      "statuses": [
+        "active",
+        "retired"
+      ]
+    },
+    "learning_catalog": {
+      "rows": 18,
+      "rubric_version": "2026.3"
+    },
+    "poc_briefs": {
+      "deadline": {
+        "max": "2027-02-05",
+        "min": "2027-02-05"
+      },
+      "missing": {
+        "brief_id": 0,
+        "deadline": 0,
+        "required_stack": 0
+      },
+      "rows": 1
+    },
+    "profiles": {
+      "distinct_employees": 4,
+      "missing": {
+        "employee_id": 0,
+        "jd_version": 1,
+        "target_jd_id": 0,
+        "track": 0
+      },
+      "pii_in_nested_text": {
+        "PHONE_IN": 1
+      },
+      "pii_in_text": {
+        "AADHAAR": 1,
+        "EMAIL": 2,
+        "PAN": 1,
+        "PHONE_IN": 2
+      },
+      "rows": 4
+    },
+    "schedule_events": {
+      "event_types": [
+        "approved_leave",
+        "release_crunch"
+      ],
+      "missing": {
+        "employee_id": 0,
+        "end_date": 0,
+        "event_type": 0,
+        "start_date": 0
+      },
+      "rows": 3
+    },
+    "week1_notes": {
+      "event_time": {
+        "max": "2027-03-01",
+        "min": "2026-12-04"
+      },
+      "missing": {
+        "employee_id": 0,
+        "note": 0
+      },
+      "pii_in_text": {},
+      "rows": 4
+    }
+  },
+  "dataset_version": "bf71eb319362ea91cbbf67c2c5ce574c66fecbf474dd6ef913daca47f6642eb6",
+  "fairness": {
+    "check": "fit and gap features recomputed without schedule events",
+    "employees_checked": 3,
+    "violations": 0
+  },
+  "monitoring": {
+    "slippage": [
+      {
+        "actual_end": "2027-01-10",
+        "alert": true,
+        "employee_id": "E3001",
+        "module_id": "L05",
+        "planned_end": "2026-12-18",
+        "slip_weeks": 3.29
+      },
+      {
+        "actual_end": "2027-01-15",
+        "alert": true,
+        "employee_id": "E2001",
+        "module_id": "L10",
+        "planned_end": "2026-12-18",
+        "slip_weeks": 4.0
+      },
+      {
+        "actual_end": "2027-02-05",
+        "alert": true,
+        "employee_id": "E2001",
+        "module_id": "L04",
+        "planned_end": "2027-01-15",
+        "slip_weeks": 3.0
+      }
+    ],
+    "triggers": [
+      {
+        "action": "re-run schedule recalculation and notify the manager",
+        "employee_id": "E3001",
+        "module_id": "L05",
+        "slip_weeks": 3.29,
+        "type": "schedule_slippage"
+      },
+      {
+        "action": "re-run schedule recalculation and notify the manager",
+        "employee_id": "E2001",
+        "module_id": "L10",
+        "slip_weeks": 4.0,
+        "type": "schedule_slippage"
+      },
+      {
+        "action": "re-run schedule recalculation and notify the manager",
+        "employee_id": "E2001",
+        "module_id": "L04",
+        "slip_weeks": 3.0,
+        "type": "schedule_slippage"
+      },
+      {
+        "action": "review the plan scope and the person's workload with the manager",
+        "employee_id": "E2001",
+        "modules": [
+          "L04",
+          "L10"
+        ],
+        "type": "recurring_slippage"
+      }
+    ]
+  },
+  "offline_snapshot": "lake\\gold\\RUN-2026-12-07-BASE\\features_2026-12-07.csv",
+  "plan_failures": [],
+  "plans_not_superseded": [
+    {
+      "active_version": 2,
+      "employee_id": "E1001",
+      "latest_event_time": "2026-12-08"
+    },
+    {
+      "active_version": 2,
+      "employee_id": "E2001",
+      "latest_event_time": "2026-12-10"
+    },
+    {
+      "active_version": 2,
+      "employee_id": "E3001",
+      "latest_event_time": "2026-12-09"
+    }
+  ],
+  "quality": {
+    "excluded_as_of": 1,
+    "pass": 13,
+    "pass_flagged": 3,
+    "quarantine": 4
+  },
+  "quarantined": [
+    {
+      "kind": "profile",
+      "reasons": [
+        "missing_mandatory:jd_version",
+        "jd_retired:JD-SWE-v1",
+        "sensitive_identifier:PAN",
+        "sensitive_identifier:AADHAAR",
+        "contradictory_feedback:python"
+      ],
+      "record_id": "E4001"
+    },
+    {
+      "kind": "interview",
+      "reasons": [
+        "orphan_employee:E4001 (profile not accepted)"
+      ],
+      "record_id": "E4001:python:Panel A"
+    },
+    {
+      "kind": "interview",
+      "reasons": [
+        "orphan_employee:E4001 (profile not accepted)"
+      ],
+      "record_id": "E4001:python:Panel B"
+    },
+    {
+      "kind": "schedule",
+      "reasons": [
+        "invalid_date_range:end 2027-01-02 before start 2027-01-10",
+        "unknown_employee:E4001"
+      ],
+      "record_id": "E4001:approved_leave:2027-01-10"
+    }
+  ],
+  "rules_version": "5f4c7489dccb664f4d320fa45f0ee76a7be65ff3a3c501a5dbbafc241ede2a98",
+  "run_id": "RUN-2026-12-07-BASE",
+  "stages_completed": [
+    "ingest",
+    "load_bronze",
+    "quality",
+    "silver",
+    "features",
+    "plans",
+    "gold",
+    "monitor"
+  ],
+  "status": "completed",
+  "unmapped_labels": []
+}

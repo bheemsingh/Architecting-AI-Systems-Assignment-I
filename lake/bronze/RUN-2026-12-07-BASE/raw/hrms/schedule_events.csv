@@ -1,0 +1,4 @@
+employee_id,event_type,start_date,end_date,learning_hours_per_week,event_time,source
+E2001,release_crunch,2026-12-14,2026-12-25,2,2026-12-01,release-calendar
+E3001,approved_leave,2027-01-04,2027-01-08,1.5,2026-11-25,hrms
+E4001,approved_leave,2027-01-10,2027-01-02,1.5,2026-11-25,hrms

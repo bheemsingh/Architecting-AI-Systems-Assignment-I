@@ -1,0 +1,349 @@
+{
+  "approved_by": null,
+  "as_of": "2026-12-07",
+  "employee_id": "E1001",
+  "features": {
+    "appraisal_score_norm": null,
+    "high_load_weeks": 0,
+    "improvement_severity": 0.25,
+    "interview_strength": 3.0,
+    "jd_skill_coverage": 0.6667,
+    "jd_text_similarity": 0.5332,
+    "promotion_readiness_gap": 0.3333,
+    "ramp_urgency": 0.2308,
+    "stack_delta_count": 3,
+    "week1_unsaid_delta": 0.6667,
+    "weekly_capacity_mean": 6.0
+  },
+  "flags": [
+    "capacity_fallback:base_hours_per_week",
+    "pii_masked:EMAIL(1)",
+    "pii_masked:PHONE_IN(1)",
+    "planner_notes:1",
+    "schedule_feed_missing:fallback_base_capacity"
+  ],
+  "gaps": [
+    {
+      "skill": "agile",
+      "sources": [
+        "jd:JD-SWE-v3"
+      ]
+    },
+    {
+      "skill": "cloud",
+      "sources": [
+        "jd:JD-SWE-v3",
+        "interview:Panel:rating=2"
+      ]
+    },
+    {
+      "skill": "control-m",
+      "sources": [
+        "week1:week1_notes[0]"
+      ]
+    },
+    {
+      "skill": "docker",
+      "sources": [
+        "jd:JD-SWE-v3",
+        "interview:Panel:rating=2"
+      ]
+    },
+    {
+      "skill": "on-call",
+      "sources": [
+        "week1:week1_notes[1]"
+      ]
+    }
+  ],
+  "input_hash": "a8459336ccd70cad10c53d561e503b2c3b00099f2fad242185299cbf30b50043",
+  "lineage": {
+    "catalog_version": "e7158cd4d8311f0d2d8e67bbee6a00ba93efb73005ce9b97b355c5746ee2a826",
+    "dataset_version": "bf71eb319362ea91cbbf67c2c5ce574c66fecbf474dd6ef913daca47f6642eb6",
+    "feature_version": "1.1.0",
+    "planner_version": "1.1.0",
+    "rubric_version": "2026.3",
+    "rules_version": "5f4c7489dccb664f4d320fa45f0ee76a7be65ff3a3c501a5dbbafc241ede2a98",
+    "run_id": "RUN-2026-12-07-BASE"
+  },
+  "modules": [
+    {
+      "covers_gaps": [
+        "cloud"
+      ],
+      "end_date": "2026-12-18",
+      "end_week": 1,
+      "evaluation_checkpoint": {
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ],
+        "date": "2026-12-18",
+        "deliverable": "Provision a resource group and a VM with the CLI",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "reviewer_signoff": {
+          "signed_at": null,
+          "signed_by": null,
+          "status": "pending"
+        },
+        "rubric_score": null,
+        "type": "hands_on"
+      },
+      "hours": 10,
+      "module_id": "L05",
+      "order": 1,
+      "prerequisites": [],
+      "start_date": "2026-12-07",
+      "start_week": 0,
+      "title": "Cloud foundations (Azure)"
+    },
+    {
+      "covers_gaps": [
+        "control-m"
+      ],
+      "end_date": "2026-12-25",
+      "end_week": 2,
+      "evaluation_checkpoint": {
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ],
+        "date": "2026-12-25",
+        "deliverable": "Create and run a job chain in the sandbox",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "reviewer_signoff": {
+          "signed_at": null,
+          "signed_by": null,
+          "status": "pending"
+        },
+        "rubric_score": null,
+        "type": "hands_on"
+      },
+      "hours": 6,
+      "module_id": "L12",
+      "order": 2,
+      "prerequisites": [],
+      "start_date": "2026-12-14",
+      "start_week": 1,
+      "title": "Batch scheduling with Control-M"
+    },
+    {
+      "covers_gaps": [
+        "on-call"
+      ],
+      "end_date": "2027-01-01",
+      "end_week": 3,
+      "evaluation_checkpoint": {
+        "criteria": [
+          {
+            "name": "Participation in the sessions",
+            "weight": 30
+          },
+          {
+            "name": "Quality of the written record or RCA",
+            "weight": 40
+          },
+          {
+            "name": "Follow-up actions identified",
+            "weight": 30
+          }
+        ],
+        "date": "2027-01-01",
+        "deliverable": "Shadow two on-call handovers and write an RCA",
+        "pass_threshold": 70,
+        "reviewer_role": "Manager",
+        "reviewer_signoff": {
+          "signed_at": null,
+          "signed_by": null,
+          "status": "pending"
+        },
+        "rubric_score": null,
+        "type": "shadowing"
+      },
+      "hours": 4,
+      "module_id": "L13",
+      "order": 3,
+      "prerequisites": [],
+      "start_date": "2026-12-21",
+      "start_week": 2,
+      "title": "On-call and incident response"
+    },
+    {
+      "covers_gaps": [
+        "agile"
+      ],
+      "end_date": "2027-01-01",
+      "end_week": 3,
+      "evaluation_checkpoint": {
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ],
+        "date": "2027-01-01",
+        "deliverable": "Plan one sprint and record the retrospective",
+        "pass_threshold": 70,
+        "reviewer_role": "Tech Lead",
+        "reviewer_signoff": {
+          "signed_at": null,
+          "signed_by": null,
+          "status": "pending"
+        },
+        "rubric_score": null,
+        "type": "hands_on"
+      },
+      "hours": 4,
+      "module_id": "L18",
+      "order": 4,
+      "prerequisites": [],
+      "start_date": "2026-12-28",
+      "start_week": 3,
+      "title": "Agile delivery"
+    },
+    {
+      "covers_gaps": [],
+      "end_date": "2027-01-08",
+      "end_week": 4,
+      "evaluation_checkpoint": {
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ],
+        "date": "2027-01-08",
+        "deliverable": "Pull request with two reviewed commits",
+        "pass_threshold": 70,
+        "reviewer_role": "Tech Lead",
+        "reviewer_signoff": {
+          "signed_at": null,
+          "signed_by": null,
+          "status": "pending"
+        },
+        "rubric_score": null,
+        "type": "hands_on"
+      },
+      "hours": 6,
+      "module_id": "L01",
+      "order": 5,
+      "prerequisites": [],
+      "start_date": "2027-01-04",
+      "start_week": 4,
+      "title": "Git branching and code review"
+    },
+    {
+      "covers_gaps": [
+        "docker"
+      ],
+      "end_date": "2027-01-22",
+      "end_week": 6,
+      "evaluation_checkpoint": {
+        "criteria": [
+          {
+            "name": "Correctness of the result",
+            "weight": 40
+          },
+          {
+            "name": "Completeness against the task",
+            "weight": 30
+          },
+          {
+            "name": "Good practice (tests, readability, safe defaults)",
+            "weight": 20
+          },
+          {
+            "name": "Explanation of choices",
+            "weight": 10
+          }
+        ],
+        "date": "2027-01-22",
+        "deliverable": "Containerise a service and run it locally",
+        "pass_threshold": 70,
+        "reviewer_role": "SME Assessor",
+        "reviewer_signoff": {
+          "signed_at": null,
+          "signed_by": null,
+          "status": "pending"
+        },
+        "rubric_score": null,
+        "type": "hands_on"
+      },
+      "hours": 10,
+      "module_id": "L03",
+      "order": 6,
+      "prerequisites": [
+        "L01"
+      ],
+      "start_date": "2027-01-11",
+      "start_week": 5,
+      "title": "Docker fundamentals"
+    }
+  ],
+  "plan_end": "2027-01-22",
+  "plan_id": "PLN-E1001-NEW_HIRE",
+  "planner_notes": [
+    "L01 added as prerequisite of L03"
+  ],
+  "planner_version": "1.1.0",
+  "poc": null,
+  "rules_version": "5f4c7489dccb664f4d320fa45f0ee76a7be65ff3a3c501a5dbbafc241ede2a98",
+  "status": "DRAFT_PENDING_HUMAN_APPROVAL",
+  "total_hours": 40,
+  "track": "NEW_HIRE",
+  "version": 1
+}

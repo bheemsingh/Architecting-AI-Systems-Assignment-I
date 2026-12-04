@@ -1,0 +1,8 @@
+{
+  "event_id": "EVT-0003",
+  "reasons": [
+    "unknown_employee:E4001",
+    "invalid_date_range:end 2027-01-02 before start 2027-01-10"
+  ],
+  "status": "rejected"
+}

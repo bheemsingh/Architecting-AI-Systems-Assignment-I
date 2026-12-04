@@ -1,0 +1,26 @@
+[
+  {
+    "employee_id": "E1001",
+    "source": "buddy",
+    "note": "Nightly batch jobs run on Control-M; the restart procedure is not in the JD and nobody has documented it. You will need to be able to restart a failed chain.",
+    "event_time": "2026-12-04"
+  },
+  {
+    "employee_id": "E1001",
+    "source": "manager",
+    "note": "Informal expectation: join the on-call secondary rotation after week four. Team is short-staffed.",
+    "event_time": "2026-12-04"
+  },
+  {
+    "employee_id": "E1001",
+    "source": "team",
+    "note": "Release branch Jenkins pipeline has legacy quirks; ask the release owner before editing jobs.",
+    "event_time": "2026-12-05"
+  },
+  {
+    "employee_id": "E1001",
+    "source": "manager",
+    "note": "Result of a post-training assessment dated next year.",
+    "event_time": "2027-03-01"
+  }
+]

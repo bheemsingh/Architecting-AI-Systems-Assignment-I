@@ -1,0 +1,90 @@
+{
+  "capacity_features_after": {
+    "high_load_weeks": 1,
+    "weekly_capacity_mean": 5.6538
+  },
+  "capacity_features_before": {
+    "high_load_weeks": 1,
+    "weekly_capacity_mean": 5.6538
+  },
+  "deadline_after": "2027-02-19",
+  "deadline_before": "2027-02-05",
+  "deadline_met_after": false,
+  "deadline_met_before": false,
+  "employee_id": "E3001",
+  "event_id": "EVT-0002",
+  "from_version": 1,
+  "latency_ms": 1.29,
+  "modules": [
+    {
+      "changed": false,
+      "module_id": "L05",
+      "new_checkpoint": "2026-12-18",
+      "new_end_week": 1,
+      "new_start_week": 0,
+      "old_checkpoint": "2026-12-18",
+      "old_end_week": 1,
+      "old_start_week": 0,
+      "shift_weeks": 0
+    },
+    {
+      "changed": false,
+      "module_id": "L07",
+      "new_checkpoint": "2027-01-01",
+      "new_end_week": 3,
+      "new_start_week": 2,
+      "old_checkpoint": "2027-01-01",
+      "old_end_week": 3,
+      "old_start_week": 2,
+      "shift_weeks": 0
+    },
+    {
+      "changed": false,
+      "module_id": "L08",
+      "new_checkpoint": "2027-01-22",
+      "new_end_week": 6,
+      "new_start_week": 3,
+      "old_checkpoint": "2027-01-22",
+      "old_end_week": 6,
+      "old_start_week": 3,
+      "shift_weeks": 0
+    },
+    {
+      "changed": false,
+      "module_id": "L01",
+      "new_checkpoint": "2027-01-29",
+      "new_end_week": 7,
+      "new_start_week": 6,
+      "old_checkpoint": "2027-01-29",
+      "old_end_week": 7,
+      "old_start_week": 6,
+      "shift_weeks": 0
+    },
+    {
+      "changed": false,
+      "module_id": "L03",
+      "new_checkpoint": "2027-02-12",
+      "new_end_week": 9,
+      "new_start_week": 8,
+      "old_checkpoint": "2027-02-12",
+      "old_end_week": 9,
+      "old_start_week": 8,
+      "shift_weeks": 0
+    },
+    {
+      "changed": false,
+      "module_id": "L04",
+      "new_checkpoint": "2027-03-05",
+      "new_end_week": 12,
+      "new_start_week": 10,
+      "old_checkpoint": "2027-03-05",
+      "old_end_week": 12,
+      "old_start_week": 10,
+      "shift_weeks": 0
+    }
+  ],
+  "plan_end_after": "2027-03-05",
+  "plan_end_before": "2027-03-05",
+  "prerequisite_violations": [],
+  "to_version": 2
+}

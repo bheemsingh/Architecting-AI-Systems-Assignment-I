@@ -1,0 +1,3 @@
+DOC-ID: MN-1177   EMPLOYEE: E2001   TYPE: meeting notes   DATE: 2026-11-28   CONFIDENTIAL: promotion committee
+Committee discussion: strong delivery; wants evidence of system design ownership and of mentoring two
+engineers before the senior promotion review.

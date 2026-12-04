@@ -1,0 +1,18 @@
+[
+  {
+    "brief_id": "POC-2026-07",
+    "employee_id": "E3001",
+    "title": "Customer event streaming PoC",
+    "target_jd_id": "JD-PLAT-DEV-v1",
+    "deadline": "2027-02-05",
+    "required_stack": [
+      "azure",
+      "kubernetes",
+      "terraform",
+      "kafka",
+      "docker"
+    ],
+    "event_time": "2026-12-01",
+    "source_doc": "adhoc/poc_kickoff_transcript.txt"
+  }
+]

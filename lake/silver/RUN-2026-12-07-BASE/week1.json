@@ -1,0 +1,23 @@
+[
+  {
+    "employee_id": "E1001",
+    "event_time": "2026-12-04",
+    "responsibility": "control-m",
+    "source": "week1_notes[0]",
+    "source_role": "buddy"
+  },
+  {
+    "employee_id": "E1001",
+    "event_time": "2026-12-04",
+    "responsibility": "on-call",
+    "source": "week1_notes[1]",
+    "source_role": "manager"
+  },
+  {
+    "employee_id": "E1001",
+    "event_time": "2026-12-05",
+    "responsibility": "jenkins",
+    "source": "week1_notes[2]",
+    "source_role": "team"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "employee_id": "E2001",
+    "end_date": "2026-12-25",
+    "event_time": "2026-12-01",
+    "event_type": "release_crunch",
+    "learning_hours_per_week": 2.0,
+    "source": "release-calendar",
+    "start_date": "2026-12-14"
+  },
+  {
+    "employee_id": "E3001",
+    "end_date": "2027-01-08",
+    "event_time": "2026-11-25",
+    "event_type": "approved_leave",
+    "learning_hours_per_week": 1.5,
+    "source": "hrms",
+    "start_date": "2027-01-04"
+  }
+]

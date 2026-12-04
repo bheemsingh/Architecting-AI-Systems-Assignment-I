@@ -1,0 +1,4 @@
+DOC-ID: KT-0231   EMPLOYEE: E1001   TYPE: KT document   DATE: 2026-12-03
+Handover of the reconciliation batch. Nightly Control-M chain 'recon_nightly' must be restarted by hand
+after a DB timeout. Connection string kept in the team wiki (password=not-recorded-here).
+Open item: the release owner has the Jenkins credentials list; ask before changing any job.

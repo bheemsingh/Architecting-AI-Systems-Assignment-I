@@ -1,0 +1,97 @@
+{
+  "diff": {
+    "capacity_features_after": {
+      "high_load_weeks": 2,
+      "weekly_capacity_mean": 5.3077
+    },
+    "capacity_features_before": {
+      "high_load_weeks": 0,
+      "weekly_capacity_mean": 6.0
+    },
+    "deadline_after": null,
+    "deadline_before": null,
+    "deadline_met_after": null,
+    "deadline_met_before": null,
+    "employee_id": "E1001",
+    "event_id": "EVT-0001",
+    "from_version": 1,
+    "latency_ms": 1.67,
+    "modules": [
+      {
+        "changed": true,
+        "module_id": "L05",
+        "new_checkpoint": "2027-01-01",
+        "new_end_week": 3,
+        "new_start_week": 0,
+        "old_checkpoint": "2026-12-18",
+        "old_end_week": 1,
+        "old_start_week": 0,
+        "shift_weeks": 2
+      },
+      {
+        "changed": true,
+        "module_id": "L12",
+        "new_checkpoint": "2027-01-08",
+        "new_end_week": 4,
+        "new_start_week": 3,
+        "old_checkpoint": "2026-12-25",
+        "old_end_week": 2,
+        "old_start_week": 1,
+        "shift_weeks": 2
+      },
+      {
+        "changed": true,
+        "module_id": "L13",
+        "new_checkpoint": "2027-01-08",
+        "new_end_week": 4,
+        "new_start_week": 4,
+        "old_checkpoint": "2027-01-01",
+        "old_end_week": 3,
+        "old_start_week": 2,
+        "shift_weeks": 1
+      },
+      {
+        "changed": true,
+        "module_id": "L18",
+        "new_checkpoint": "2027-01-15",
+        "new_end_week": 5,
+        "new_start_week": 4,
+        "old_checkpoint": "2027-01-01",
+        "old_end_week": 3,
+        "old_start_week": 3,
+        "shift_weeks": 2
+      },
+      {
+        "changed": true,
+        "module_id": "L01",
+        "new_checkpoint": "2027-01-22",
+        "new_end_week": 6,
+        "new_start_week": 5,
+        "old_checkpoint": "2027-01-08",
+        "old_end_week": 4,
+        "old_start_week": 4,
+        "shift_weeks": 2
+      },
+      {
+        "changed": true,
+        "module_id": "L03",
+        "new_checkpoint": "2027-02-05",
+        "new_end_week": 8,
+        "new_start_week": 7,
+        "old_checkpoint": "2027-01-22",
+        "old_end_week": 6,
+        "old_start_week": 5,
+        "shift_weeks": 2
+      }
+    ],
+    "plan_end_after": "2027-02-05",
+    "plan_end_before": "2027-01-22",
+    "prerequisite_violations": [],
+    "to_version": 2
+  },
+  "event_id": "EVT-0001",
+  "from_version": 1,
+  "latency_ms": 1.67,
+  "status": "applied",
+  "to_version": 2
+}
