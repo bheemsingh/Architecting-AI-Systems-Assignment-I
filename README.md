@@ -1,13 +1,12 @@
 # ACI Assignment I – End-to-End Data & Feature Pipeline for an AI-Enabled L&D System
 
-Prototype for the L&D competency, onboarding and career-progression system described in `ACI\task 1.docx`.
+Prototype for the L&D competency, onboarding and career-progression system described in `Architecting-AI-Systems-Assignment-I\Assignment 1.pdf`.
 Synthetic data only. Python 3.8 with pandas, scikit-learn, python-docx and matplotlib; SQLite and JSON storage.
 
 ## Contents
 | Path | What it is |
 |---|---|
 | `report/Architecture and Pipeline Report.docx` | Architecture and pipeline report (CONOPS, storage, quality, DPDP, features, plans, versioning, tests, limitations) |
-| `report/figures/` | architecture diagram and before/after timelines |
 | `DEMO_WALKTHROUGH.md` | step-by-step demo (about 5 minutes) with commands |
 | `run_pipeline.py` | command line: `batch`, `events`, `rollback`, `show` |
 | `pipeline/` | the pipeline modules (ingestion, quality gates, silver, features, store, planner, scheduler, monitor, access, orchestration) |
@@ -42,7 +41,6 @@ copy tests\fixtures\events\*.json events\inbox\
 python -I run_pipeline.py events
 python -I run_pipeline.py show E1001 --role manager
 python -I -m unittest discover -s tests -p "test_*.py" -v
-python -I report\build_report.py
 ```
 
 ## Status
